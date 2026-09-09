@@ -8,20 +8,22 @@
 
 ## 1. 当前任务
 
-v0.962已完成learned-content causal-dose / Selection-pressure线路重审。natural integrated evidence并非transport/address全零：v0.936有15/103 actual receiver具token address，v0.939有21个learned-changed delivered、2个receiver具任意address，但readable changed-value dose仍0；继续扩同类fixed32主要等待稀疏coordinate碰撞。与此同时v0.904/v0.906已证明actual learned donor content在真正被receiver读取时可7/7因果恢复heldout完整operation并穿过physical receipt/storage/cost，因此不支持decoder/hard receiver gap。C8e directional communication Selection保持clean negative（4/8 vs gate7/8），不能用Selection救dose。更上游未闭合的是D：v0.897有19/19 dual parameter native write，v0.898仅资格化same-slot heldout identity、6/19 learned-dependent full candidate，尚未覆盖F cue/slot abstraction。主线因此恢复D-first，下一design固定使用v0.897全部19条pre-heldout source，不只挑6条positive。
+v0.963在执行 E/F H128 前发现并关闭了一个重要设计混淆：v0.897全部19条 dual-parameter native-writer source 虽然 writer 19/19、v0.898 same-slot heldout learned-dependent full candidate 6/19，但19条都共享 literal trace roles `{entity2, SHARE12, argument23(coord4)}`。lifetime Learning不会 retarget heritable `node_trace_port`，因此这些source没有E的raw-coordinate备选，也没有F的entity-slot备选。直接跑E/F会把结构缺项误判成Learning失败。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST`
+为避免再开 supply grid，本轮 exact 重放 v0.951 已冻结的4096 lineages×generation0..8（32768 historical births，zero world）。g8已有 SHARE=81、Learning-ready=791、SHARE+ready=22，但从g0到g8 **multi-raw-role始终0/4096，multi-entity-role始终0/4096**。当前16-node、one-trace-port-per-node表示若完整预存 `SHARE+4 raw+4 entity` literal basis，至少需要9个distinct trace nodes（56.25% node capacity）。这说明active断点是 representation width + developmental supply，而不是writer/feedback或已执行的E/F negative；schema理论上仍可表达多role。
 
-next：`DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY`
+active experiment：`DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY`
+
+next：`REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
 - 单一统一Subject Graph；4个调度/发育region，总容量16 nodes / 16 edges，region不是固定语义模块。
-- `SubjectVMStorage.structural_array_names()`定义41个whole-node/whole-edge heritable fields；single-parent heredity复制这些base alleles，lifetime learned/dynamic state不遗传。
-- 新founder initializer只为现有heritable structural surface提供t=0 role-neutral variation；它不是Knowledge网络、SHARE scaffold或第二套genome。
-- ordinary descendant mutation仍使用原generic low-rate owner；founder genesis与ongoing mutation的生命周期/accounting已分离。
-- ordinary input86D；accepted epistemic suffix为`packet-present + 24D ThoughtToken`，packet-enabled总输入111D。
-- `epistemic_readback.enabled=false`，NGLK/GenomeOrganization/two-parent production activation均未由本机制授权。
+- 每个node只有一个heritable `node_trace_port`；current candidate ABI用entity-reference ports `0..4`、SHARE action port `12`、argument ports `(16,17,18,22,23)`。E四个raw alternatives对应`17,18,22,23`。
+- lifetime Learning只更新learned continuous deltas，不改变discrete trace-port identity；多离散候选必须在task entry结构中已有相应role。
+- `signal_target_projection`当前disabled且属于physical SIGNAL路径，不是Action candidate target选择器。
+- `SubjectVMStorage.structural_array_names()`定义41个whole-node/whole-edge heritable fields；single-parent heredity复制base alleles，lifetime learned/dynamic state不遗传。
+- founder initializer只为现有heritable structural surface提供t=0 role-neutral variation；production default仍OFF；NGLK/GenomeOrganization/two-parent未由Knowledge线授权。
 
 ## 3. 当前能力边界
 
@@ -29,19 +31,17 @@ next：`DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENT
 |---|---|---|
 | autonomous full operation + dual parameter local Learning | v0.897 target+argument dual write 19/19 | POSITIVE component |
 | donor same-slot heldout identity reuse | v0.898 learned-dependent full candidate 6/19 | POSITIVE bounded |
-| E raw-coordinate / F cue+slot structured responsibility | post-autonomous substrate尚未重测 | **ACTIVE D** |
+| alternative raw/entity role vocabulary | v0.897 all19 fixed single roles；v0.951 g0..g8 multi-raw=0、multi-entity=0 | **ACTIVE representation/development boundary** |
+| E raw-coordinate / F cue+slot structured responsibility | 当前source在task entry缺非平凡备选，H128未执行 | PARK pending boundary review |
 | donor wire quantization | repeated ordinary Learning 6/6 any-wire | POSITIVE |
 | controlled receiver learned-content use | v0.904/v0.906 addressed physical content causal reuse 7/7 | POSITIVE component |
-| less-selected natural learned-content delivery | v0.939 21 changed-delivered | POSITIVE supply |
-| natural readable receiver content dose | any-address joint 2/21，但changed-value readable overlap 0 | UNQUALIFIED / no more same-panel expansion |
-| direct same-coordinate transceiver protocol | diagnostic sufficient motif，不是Knowledge mandatory gate | PARK / REFERENCE |
+| natural readable receiver content dose | changed-value readable overlap 0 | UNQUALIFIED / no same-panel expansion |
 | ordinary directional communication Selection | C8e 4/8 positive，未达7/8 gate | CLEAN NEGATIVE / HOLD |
 | E/F/G transfer-composition apparatus | v0.820/v0.821 mechanically qualified | DOWNSTREAM after D |
-| integrated Knowledge Selection | D/T/P/R/C之后 | HOLD |
 
 ## 4. 下一动作
 
-设计post-autonomous E/F donor representation re-entry：source pool固定v0.897全部19条dual-parameter native-writer source，在E/F task entry清空acquired/dynamic state，只保留generic structure。E必须测raw-coordinate responsibility跨heldout identity；F必须测cue-defined target responsibility跨identity+slot permutation。不得只挑v0.898六条heldout positive，不选fresh panel、不运行transfer/G/Selection、不加teacher/semantic port/decoder，也不启NGLK/GO/two-parent或调rate。
+做 alternative-role vocabulary representation/development source-first review。只比较：浅代际供给不足、one-port-per-node宽度成本、已accepted generic organization/development substrate以及“暂时PARK E/F”之间的解释和代价。不得为了过E/F按hidden X/Y旋转port、挑source、加scalar decoder或task scaffold；不得直接启GenomeOrganization/two-parent/lifetime structural retargeting，也不调founder/rate/depth。review前不跑fresh Simulation。
 
 ## 5. 类型化任务进度树
 

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
+  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
   "next_experiment_ids": [
-    "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY"
+    "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -59589,49 +59589,109 @@
     {
       "id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
       "type": "DESIGN",
-      "status": "PLANNED_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY_DESIGN",
+      "status": "COMPLETE_POST_AUTONOMOUS_EF_REENTRY_SUPERSEDED_FIXED_LITERAL_VOCABULARY_SHALLOW_HEREDITARY_MULTI_ROLE_ZERO_REPRESENTATION_REVIEW_NEXT",
       "evidence_class": "DESIGN",
       "new_mechanism": false,
       "purpose": "Design a D-only E/F structured-responsibility re-entry on the complete v0.897 all19 autonomous dual-parameter native-writer source set, fresh-zero at task entry, so cue/slot abstraction is tested before transfer/composition/Selection without selecting the six later heldout positives.",
       "parent_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
-      "source_doc": "docs/迭代/v0.962_learned_content_causal_dose_selection_pressure_source-first审查.md",
+      "source_doc": "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
       "context_docs": [
+        "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
         "docs/迭代/v0.962_learned_content_causal_dose_selection_pressure_source-first审查.md",
-        "docs/迭代/v0.869_post86d_donor_representation_evidence_boundary_source-first审查.md",
         "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
         "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
-        "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
-        "docs/迭代/v0.822_compositional_horizontal_knowledge_transfer_apparatus_result_source-first审查.md"
+        "docs/迭代/v0.951_hereditary_protocol_learning_joint_depth_accumulation执行结果.md",
+        "docs/迭代/v0.913_single_pass_role_neutral_founder_structural_initialization机械预检.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
-        "Zero-Simulation design first; no fresh panel or Simulation execution in the design unit.",
-        "Use all19 v0.897 dual-parameter native-writer sources before reading v0.898 outcome; do not select only heldout-positive sources.",
-        "Fresh-zero acquired/dynamic state at E/F task entry; preserve source structural substrate only.",
-        "E and F both required: E tests raw-coordinate responsibility across heldout identity; F tests cue-defined target responsibility across heldout identity and slot permutation.",
-        "No X/Y label, correct target/resource, teacher, semantic port, decoder, Goal/reward scalar or forced candidate may enter runtime.",
-        "Source absent/no candidate/no identifying experience/no write/no competence are valid typed outcomes.",
-        "Do not run transfer/P/R/G/Selection until D is separately qualified.",
-        "No NGLK/GenomeOrganization/two-parent/rate/founder/default change."
+        "Zero Simulation and zero fresh identity; v0.951 replay may use only its exact frozen4096x8 identities and generation ceiling.",
+        "Do not execute E/F H128 when the task-entry source lacks nontrivial alternative raw/entity roles.",
+        "Do not rotate/retarget source ports from hidden X/Y or select sources by hidden assignment.",
+        "Do not select only v0.898 heldout positives.",
+        "Do not convert this representation/development observation into a Learning negative.",
+        "No task-specific port scaffold, scalar coordinate decoder, teacher or correct target/resource.",
+        "No lifetime structural retargeting, NGLK, GenomeOrganization, two-parent, founder/rate/depth/default change in this unit.",
+        "No transfer/P/R/G/Selection until the representation boundary is reviewed."
       ],
       "protocol": {
         "source_first": true,
-        "v0962_sha256": "32a9662543170ee8fa40a64572d1565cea18e7139ac162fb6fe2c8142ca8d88c",
-        "v0897_sha256": "0f34ebdcb4bc5fd5038122b5d631bfcc44e7292dd6a88002e7f39670054c72c5",
-        "source_count": 19,
-        "source_selection": "all-v0897-preheldout",
+        "artifact_canonical_sha256": "3202692f8ba2a2e22c08cd44e1ce50db4c53ddb5f51fe98891a77c778b421c71",
+        "v0897_source_count": 19,
+        "v0897_literal_write_trace_ports": [
+          2,
+          12,
+          23
+        ],
+        "historical_replay_source": "v0.951 fixed4096 generation0..8",
+        "historical_birth_replay": 32768,
+        "fresh_scientific_runs": 0,
         "simulation_runs_authorized": 0,
+        "g8_share": 81,
+        "g8_learning_ready": 791,
+        "g8_share_learning_ready": 22,
+        "multi_raw_role_all_generations": 0,
+        "multi_entity_role_all_generations": 0,
+        "full_EF_literal_basis_minimum_distinct_trace_ports": 9,
+        "node_capacity": 16,
         "production_default_change_authorized": false
       },
       "development_seeds": [],
       "evidence_ids": [
         "EVID-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW",
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN",
-        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW"
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned D-only re-entry design using all19 pre-heldout autonomous dual-parameter writer sources.",
+      "result_summary": "The planned all19 E/F execution is superseded before H128: all19 v0.897 sources share fixed entity2/SHARE12/argument23(coord4) vocabulary, and exact v0.951 fixed4096x8 replay has zero multi-raw and zero multi-entity graphs at every generation. This is a representation/development boundary, not an E/F Learning negative.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_REVIEW",
+      "status": "PLANNED_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_REVIEW",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Separate shallow developmental supply from one-port-per-node operation-vocabulary width cost and decide whether E/F should wait for generic organization or whether a general representation mechanism deserves independent admission.",
+      "parent_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
+      "source_doc": "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
+      "context_docs": [
+        "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GRAPH_OWNERSHIP_ARCHITECTURE_AUTHORITY.md",
+        "docs/迭代/v0.613_shared_genome_organization_substrate工程实现.md",
+        "docs/迭代/v0.915_role_neutral_subjectvm_founder_structural_initialization工程实现.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation/source-first review first.",
+        "Do not treat E/F as failed Learning.",
+        "Do not enable GenomeOrganization/two-parent/lifetime retargeting merely to pass E/F.",
+        "Compare existing generic substrate, defer/park, and representation alternatives before mechanism admission.",
+        "No task-conditioned port scaffold or scalar answer decoder.",
+        "No founder/mutation rate or depth tuning.",
+        "No transfer/G/Selection."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "parent_artifact_sha256": "3202692f8ba2a2e22c08cd44e1ce50db4c53ddb5f51fe98891a77c778b421c71",
+        "new_mechanism_authorized": false,
+        "production_default_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned source-first architecture review; no new mechanism or execution is authorized.",
       "next_experiment_ids": []
     }
   ]

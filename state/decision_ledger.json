@@ -10738,6 +10738,20 @@
         "EVID-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW"
       ],
       "next_p0": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY"
+    },
+    {
+      "id": "DEC-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
+      "status": "REPRESENTATION_DEVELOPMENT_BOUNDARY_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
+      "decision": "Supersede the planned all19 E/F H128 execution before task steps. The all19 source family has one fixed literal target/argument vocabulary, while exact frozen4096x8 hereditary replay still has zero graphs with two raw-resource roles or two entity-reference roles. Preserve writer/same-slot positives, classify the gap as representation/development debt, and review generic organization/representation alternatives before any new mechanism or E/F rerun.",
+      "evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
+        "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN"
+      ],
+      "next_p0": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
     }
   ]
 }

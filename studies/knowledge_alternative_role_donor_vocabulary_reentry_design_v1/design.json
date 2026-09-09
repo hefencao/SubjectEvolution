@@ -1,0 +1,497 @@
+{
+  "schema": "se-knowledge-alternative-role-donor-vocabulary-reentry-design-v1",
+  "status": "POST_AUTONOMOUS_EF_REENTRY_SUPERSEDED_FIXED_LITERAL_VOCABULARY_SHALLOW_HEREDITARY_MULTI_ROLE_ZERO_REPRESENTATION_REVIEW_NEXT",
+  "source_facts": {
+    "all_frozen_sources_exact": true,
+    "v0897_all19": true,
+    "v0897_all_coord4": true,
+    "v0897_all_literal_write_ports_2_12_23": true,
+    "v0898_only_same_slot_boundary": true,
+    "current_raw_argument_ports_exact": true,
+    "current_entity_reference_ports_exact": true,
+    "current_share_port_exact12": true,
+    "current_node_capacity16": true,
+    "signal_target_projection_disabled": true,
+    "v0951_fixed4096x8": true,
+    "v0951_replay_generations0_to8": true,
+    "v0951_multi_raw_zero_all_generations": true,
+    "v0951_multi_entity_zero_all_generations": true,
+    "v0951_share_ready_multi_both_zero_all_generations": true,
+    "v0951_g8_share81": true,
+    "v0951_g8_learning_ready791": true,
+    "v0951_g8_share_learning_ready22": true,
+    "v0951_g8_multi_raw_zero": true,
+    "v0951_g8_multi_entity_zero": true,
+    "full_EF_literal_basis_minimum9_of16": true,
+    "zero_new_simulation": true,
+    "zero_fresh_identity": true,
+    "no_shared_runtime_change": true
+  },
+  "source_fact_passed": 24,
+  "source_fact_total": 24,
+  "design_contracts": {
+    "supersede_all19_direct_EF_execution": true,
+    "do_not_treat_fixed_literal_source_as_learning_negative": true,
+    "do_not_rotate_or_retarget_source_ports_by_hidden_answer": true,
+    "do_not_select_source_by_hidden_X_or_Y": true,
+    "do_not_select_only_v0898_positive_six": true,
+    "do_not_expand_v0951_beyond_generation8": true,
+    "reuse_only_v0951_frozen_identity_history": true,
+    "alternative_role_metrics_task_outcome_blind": true,
+    "multi_role_ge2_is_minimal_nontrivial_precondition_not_success_gate": true,
+    "full_four_way_basis_is_representation_cost_not_required_mechanism": true,
+    "do_not_enable_signal_target_projection_as_candidate_shortcut": true,
+    "do_not_add_scalar_coordinate_decoder": true,
+    "do_not_add_teacher_correct_target_or_correct_resource": true,
+    "do_not_enable_lifetime_structural_retargeting_without_admission": true,
+    "do_not_enable_nglk_genome_organization_two_parent_as_rescue": true,
+    "do_not_tune_founder_or_mutation_rate_for_EF": true,
+    "do_not_run_transfer_G_selection": true,
+    "representation_boundary_review_before_new_mechanism": true,
+    "source_supply_and_schema_capacity_kept_separate": true,
+    "v0897_writer_positive_retained": true,
+    "v0898_same_slot_positive_retained": true,
+    "zero_simulation": true,
+    "zero_simulation_steps": true,
+    "production_default_unchanged": true
+  },
+  "design_contract_passed": 24,
+  "design_contract_total": 24,
+  "literal_vocabulary": {
+    "v0897_sources": 19,
+    "v0897_native_write_trace_port_sets": [
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ],
+      [
+        2,
+        12,
+        23
+      ]
+    ],
+    "entity_reference_port": 2,
+    "share_action_port": 12,
+    "raw_argument_port": 23,
+    "candidate_coordinate": 4,
+    "interpretation": "the source family can learn continuous target/argument parameters on one fixed literal operation vocabulary but cannot learn discrete port retargeting during lifetime"
+  },
+  "current_abi": {
+    "node_capacity": 16,
+    "entity_reference_token_ports": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "candidate_argument_token_ports": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "E_raw_argument_token_ports": [
+      17,
+      18,
+      22,
+      23
+    ],
+    "share_action_token_port": 12,
+    "signal_target_projection_enabled": false,
+    "full_EF_literal_basis_minimum_distinct_trace_ports": 9,
+    "full_EF_literal_basis_fraction_of_node_capacity": 0.5625
+  },
+  "frozen_shallow_hereditary_role_supply": [
+    {
+      "generation": 0,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3810,
+        "1": 286
+      },
+      "entity_role_histogram": {
+        "0": 3753,
+        "1": 343
+      },
+      "all_argument_role_histogram": {
+        "0": 3747,
+        "1": 349
+      },
+      "share": 78,
+      "learning_ready": 751,
+      "share_learning_ready": 17,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    },
+    {
+      "generation": 1,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3811,
+        "1": 285
+      },
+      "entity_role_histogram": {
+        "0": 3752,
+        "1": 344
+      },
+      "all_argument_role_histogram": {
+        "0": 3749,
+        "1": 347
+      },
+      "share": 80,
+      "learning_ready": 754,
+      "share_learning_ready": 18,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    },
+    {
+      "generation": 2,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3810,
+        "1": 286
+      },
+      "entity_role_histogram": {
+        "0": 3749,
+        "1": 347
+      },
+      "all_argument_role_histogram": {
+        "0": 3748,
+        "1": 348
+      },
+      "share": 81,
+      "learning_ready": 758,
+      "share_learning_ready": 18,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    },
+    {
+      "generation": 3,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3808,
+        "1": 288
+      },
+      "entity_role_histogram": {
+        "0": 3747,
+        "1": 349
+      },
+      "all_argument_role_histogram": {
+        "0": 3745,
+        "1": 351
+      },
+      "share": 81,
+      "learning_ready": 760,
+      "share_learning_ready": 18,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    },
+    {
+      "generation": 4,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3805,
+        "1": 291
+      },
+      "entity_role_histogram": {
+        "0": 3744,
+        "1": 352
+      },
+      "all_argument_role_histogram": {
+        "0": 3739,
+        "1": 356,
+        "2": 1
+      },
+      "share": 81,
+      "learning_ready": 760,
+      "share_learning_ready": 18,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    },
+    {
+      "generation": 5,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3799,
+        "1": 297
+      },
+      "entity_role_histogram": {
+        "0": 3742,
+        "1": 354
+      },
+      "all_argument_role_histogram": {
+        "0": 3731,
+        "1": 364,
+        "2": 1
+      },
+      "share": 81,
+      "learning_ready": 771,
+      "share_learning_ready": 20,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    },
+    {
+      "generation": 6,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3794,
+        "1": 302
+      },
+      "entity_role_histogram": {
+        "0": 3739,
+        "1": 357
+      },
+      "all_argument_role_histogram": {
+        "0": 3725,
+        "1": 370,
+        "2": 1
+      },
+      "share": 80,
+      "learning_ready": 779,
+      "share_learning_ready": 21,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    },
+    {
+      "generation": 7,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3790,
+        "1": 306
+      },
+      "entity_role_histogram": {
+        "0": 3732,
+        "1": 364
+      },
+      "all_argument_role_histogram": {
+        "0": 3720,
+        "1": 375,
+        "2": 1
+      },
+      "share": 79,
+      "learning_ready": 782,
+      "share_learning_ready": 21,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    },
+    {
+      "generation": 8,
+      "rows": 4096,
+      "raw_role_histogram": {
+        "0": 3786,
+        "1": 310
+      },
+      "entity_role_histogram": {
+        "0": 3730,
+        "1": 366
+      },
+      "all_argument_role_histogram": {
+        "0": 3714,
+        "1": 381,
+        "2": 1
+      },
+      "share": 81,
+      "learning_ready": 791,
+      "share_learning_ready": 22,
+      "multi_raw_role": 0,
+      "multi_entity_role": 0,
+      "multi_raw_and_entity_role": 0,
+      "share_ready_multi_raw": 0,
+      "share_ready_multi_entity": 0,
+      "share_ready_multi_raw_and_entity": 0,
+      "share_ready_all4_raw": 0,
+      "share_ready_atleast4_entity": 0,
+      "share_ready_all4_raw_atleast4_entity": 0
+    }
+  ],
+  "route_comparison": {
+    "RUN_ALL19_EF_H128": {
+      "decision": "REJECT",
+      "reason": "all19 task-entry graphs share one entity-reference role and one raw-argument role; E/F nontrivial alternatives are structurally unavailable before Learning"
+    },
+    "ROTATE_PORTS_TO_MATCH_HIDDEN_XY": {
+      "decision": "REJECT",
+      "reason": "would inject the hidden answer through source structure rather than test learned structured responsibility"
+    },
+    "WAIT_FOR_MORE_RANDOM_FIXED32_OR_SHALLOW_DEPTH": {
+      "decision": "REJECT_NOW",
+      "reason": "the exact frozen 4096x8 hereditary history has zero multi-raw and zero multi-entity sources at every generation; another nearby sparse-supply panel has low information value"
+    },
+    "ENABLE_EXISTING_OPTIONAL_ORGANIZATION_OR_NEW_LIFETIME_RETARGETING": {
+      "decision": "NOT_AUTHORIZED",
+      "reason": "the observation identifies representation/development debt but does not choose a mechanism; generic alternatives must be compared source-first"
+    },
+    "REPRESENTATION_DEVELOPMENT_BOUNDARY_REVIEW": {
+      "decision": "SELECT",
+      "reason": "separate a broad operation-vocabulary width/development issue from E/F benchmark semantics before deciding whether to defer, reuse an existing generic substrate, or admit a more general representation change"
+    }
+  },
+  "next_review": {
+    "id": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+    "questions": [
+      "Is the observed lack of alternative operation roles primarily a shallow developmental-supply issue, a one-port-per-node representation-width cost, or both?",
+      "Can an already accepted generic substrate address this without task-conditioned structure or rate tuning?",
+      "Should E/F remain blocked pending generic graph organization, or is a more general candidate representation change justified independently of E/F?"
+    ],
+    "forbidden_shortcuts": [
+      "hidden-X/Y source rotation",
+      "task-specific port scaffold",
+      "scalar correct-coordinate decoder",
+      "Selection rescue",
+      "result-conditioned founder/rate/depth expansion"
+    ]
+  },
+  "historical_birth_replay": 32768,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST",
+  "claim_boundary": "Zero-Simulation source/representation design using only frozen pre-existing evidence and exact v0.951 identities. It supersedes the all19 direct E/F execution because those sources lack nontrivial alternative discrete roles. It does not establish a hard schema impossibility, choose a new mechanism, qualify E/F, transfer, G, fitness or Selection, or authorize NGLK/GenomeOrganization/two-parent/rate/default changes.",
+  "canonical_sha256": "3202692f8ba2a2e22c08cd44e1ce50db4c53ddb5f51fe98891a77c778b421c71"
+}

@@ -33962,6 +33962,51 @@
         "EVID-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW"
       ],
       "claim_boundary": "Existing-evidence route review only; no E/F donor qualification, natural receiver dose, communication Selection, end-to-end transfer/composition, fitness or mechanism admission."
+    },
+    {
+      "id": "EVID-SUBJECT-KNOWLEDGE-ALTERNATIVE-ROLE-DONOR-VOCABULARY-REENTRY-DESIGN",
+      "experiment_id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
+      "evidence_class": "DESIGN",
+      "status": "ALL19_DIRECT_EF_REENTRY_SUPERSEDED_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_IDENTIFIED",
+      "source_doc": "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "3202692f8ba2a2e22c08cd44e1ce50db4c53ddb5f51fe98891a77c778b421c71",
+        "source_facts": "24/24",
+        "design_contracts": "24/24",
+        "v0897_sources": 19,
+        "v0897_literal_trace_ports": [
+          2,
+          12,
+          23
+        ],
+        "v0951_historical_birth_replay": 32768,
+        "v0951_generation_max": 8,
+        "g8_share": 81,
+        "g8_learning_ready": 791,
+        "g8_share_learning_ready": 22,
+        "multi_raw_role_g0_to_g8": 0,
+        "multi_entity_role_g0_to_g8": 0,
+        "node_capacity": 16,
+        "full_EF_literal_basis_minimum_trace_ports": 9,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_ALTERNATIVE_ROLE_VOCABULARY_REPRESENTATION_BOUNDARY_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.963_alternative_role_donor_vocabulary_reentry设计.md",
+        "studies/knowledge_alternative_role_donor_vocabulary_reentry_design_v1/design.json",
+        "studies/knowledge_alternative_role_donor_vocabulary_reentry_design_v1/design.py",
+        "studies/knowledge_alternative_role_donor_vocabulary_reentry_design_v1/test_design.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-NATIVE-WRITER",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
+        "EVID-SUBJECT-VM-HEREDITARY-PROTOCOL-LEARNING-JOINT-DEPTH-ACCUMULATION",
+        "EVID-SUBJECT-VM-SINGLE-PASS-FOUNDER-STRUCTURAL-INITIALIZATION-PREFLIGHT"
+      ],
+      "claim_boundary": "Zero-Simulation frozen-source design. Identifies absent alternative-role vocabulary in the planned all19 denominator and frozen shallow hereditary history; does not establish E/F Learning failure, hard schema impossibility, mechanism need, transfer/G/fitness/Selection, or authorize organization/rate/default changes."
     }
   ]
 }

@@ -146,6 +146,8 @@ ordinary parameterized action
 - reusable carrier不是observer答案或固定semantic teacher；
 - recoding/cut/control能区分记题、固定路径与关系复用。
 
+当前 active boundary（v0.963）：已有 writer 与 same-slot reuse 正证据不能直接升级为 E/F。v0.897 all19 source 只拥有一个 literal entity role 与一个 raw-argument role；frozen v0.951 shallow hereditary history 到 g8 仍没有同图 multi-raw 或 multi-entity role。由于 lifetime Learning 不 retarget discrete `node_trace_port`，当前首先要审的是 **alternative operation-role vocabulary 的 representation width / developmental supply**。这不是理由去为 benchmark 预装 port basis，也不是自动启用 GenomeOrganization/two-parent/lifetime structural plasticity 的授权。
+
 ## 12. Horizontal reuse 与组合
 
 **长期价值：DOWNSTREAM，高。**
