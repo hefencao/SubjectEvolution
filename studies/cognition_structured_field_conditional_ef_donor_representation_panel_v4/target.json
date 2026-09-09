@@ -1,0 +1,462 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-donor-target-v4",
+  "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
+  "question": "Can fixed hidden-blind v0.975 tick0-qualified typed-field donor structures learn E raw-coordinate responsibility and F four-way identity-independent lifecycle target-role responsibility over H128, with heldout competence read from a fresh donor cognition episode, causally dependent on lifetime learned deltas and linked to an ordinary 24D carrier?",
+  "source": {
+    "count_per_axis": 8,
+    "source_conditioned": true,
+    "natural_prevalence_claim": false,
+    "snapshot_file_sha256": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d",
+    "snapshot_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+    "source_manifest_canonical_sha256": "53acbd8a25f41ecbe8db622e1c2a795aa10084f0853873f3a6c30074465d76a3",
+    "E": {
+      "generation": 4096,
+      "qualified_pool": 21,
+      "selected_lineage_ordinals": [
+        4,
+        8,
+        52,
+        55,
+        69,
+        80,
+        82,
+        89
+      ],
+      "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-mechanical-qualification"
+    },
+    "F": {
+      "generation": 1024,
+      "qualified_pool": 12,
+      "selected_lineage_ordinals": [
+        11,
+        47,
+        67,
+        129,
+        139,
+        150,
+        216,
+        217
+      ],
+      "selection_rule": "first8-by-fixed-lineage-ordinal-after-hidden-blind-tick0-four-role-qualification"
+    },
+    "acquired_state_included": false,
+    "source_replacement_forbidden": true,
+    "hidden_or_outcome_screening_forbidden": true
+  },
+  "body_baseline": {
+    "file_sha256": "e1a3e5e825461d1bdba7b87a5362ddf49517ae50ebcf14aaa6fb0989c17e3cc2",
+    "canonical_sha256": "1ac753002efceca627c7ff4a5d0a8697465345ea8c1b3ecacc4c8e81c1b40606",
+    "paired_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "E_F_same_body_per_ordinal": true,
+    "identity_fields_excluded": [
+      "entity_id",
+      "alive",
+      "lineage_id",
+      "primary_subject_id",
+      "lineage_subject_id",
+      "genetic_parent_count",
+      "genetic_parent_entity_ids",
+      "genetic_parent_subject_ids"
+    ]
+  },
+  "fresh_identity_audit": {
+    "schema": "se-cognition-structured-field-conditional-ef-fresh-identity-audit-v4",
+    "baseline_main": "2e971594",
+    "baseline_main_full": "2e971594503500986d090b64fc159f92b66d6822",
+    "E_task_seeds": [
+      983310001,
+      983310002,
+      983310003,
+      983310004,
+      983310005,
+      983310006,
+      983310007,
+      983310008
+    ],
+    "F_task_seeds": [
+      983320001,
+      983320002,
+      983320003,
+      983320004,
+      983320005,
+      983320006,
+      983320007,
+      983320008
+    ],
+    "baseline_tracked_repo_exact_seed_hits": 0,
+    "baseline_tracked_repo_hit_records": [],
+    "external_results_exact_seed_content_hits": 0,
+    "external_results_exact_seed_content_records": [],
+    "external_results_exact_seed_filename_hits": 0,
+    "external_results_exact_seed_filename_records": [],
+    "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v4",
+    "single_use_result_root_absent": true,
+    "consumed_result_roots": [
+      "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v1",
+      "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v2",
+      "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v3"
+    ],
+    "consumed_result_roots_reused": false,
+    "consumed_partial_raw_reused": false,
+    "audit_before_formal_H128_execution": true,
+    "seed_choice_read_no_task_outcomes": true,
+    "source_choice_read_no_task_outcomes": true,
+    "simulation_runs": 0,
+    "simulation_step_calls": 0,
+    "canonical_sha256": "27cf91b8d7fc046db4d5711a38ed30506d924b48f88de2147ce72ed61c5630ce"
+  },
+  "task_contract": {
+    "units": 16,
+    "E_task_seeds": [
+      983310001,
+      983310002,
+      983310003,
+      983310004,
+      983310005,
+      983310006,
+      983310007,
+      983310008
+    ],
+    "F_task_seeds": [
+      983320001,
+      983320002,
+      983320003,
+      983320004,
+      983320005,
+      983320006,
+      983320007,
+      983320008
+    ],
+    "task_units_sha256": "52ad1d031a7622afae81983d7ee2391bc9a2a081b0d5ec83d823aaefe8bff641",
+    "H": 128,
+    "task_independent_warmup_steps_per_unit": 0,
+    "E_physical_raw_coordinates": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "E_hidden_X_balanced": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3
+    ],
+    "F_hidden_Y_balanced": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      0
+    ],
+    "F_fixed_raw_coordinate_balanced": [
+      1,
+      2,
+      3,
+      0,
+      3,
+      0,
+      1,
+      2
+    ],
+    "F_role_names": [
+      "current-low-energy",
+      "current-high-energy",
+      "previously-observed-retained",
+      "provenance-only-retained"
+    ],
+    "F_descriptor_names": [
+      "present",
+      "observed-current",
+      "objective-fact-present",
+      "energy-ratio",
+      "retained-reference",
+      "staleness-fraction"
+    ],
+    "F_role_descriptors": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.20000000298023224,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.800000011920929,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0,
+        0.5,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "F_slot_permutations": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "F_identity_visits_every_role_each_four_episodes": true,
+    "controlled_working_set_fixture_uses_existing_owner_API_only": true,
+    "same_tick_lifecycle_initialization": true,
+    "observation_reliability_cut": "instance-local sensor_quality floor1 hidden-blind nuisance control",
+    "post_observation_current_energy_literal_not_identity": true,
+    "no_direct_field_batch_or_score_write": true,
+    "ordinary_parameterized_SHARE_only": true,
+    "ordinary_feedback_plasticity_only": true,
+    "no_correct_choice_teacher": true,
+    "sensor_noise_zero_only_to_freeze_neutral_descriptor_surface": true,
+    "partner_detection_reliability_cut_instance_local": true,
+    "remote_heldout_task_blind_lifecycle_preservation": true,
+    "heldout_training_partner_working_set_field_leakage_forbidden": true,
+    "post_H128_fresh_donor_cognition_episode": true,
+    "fresh_episode_world_body_unchanged": true,
+    "fresh_episode_exact_hereditary_source_reinstalled": true,
+    "fresh_episode_transient_storage_trace_thought_workingset_reinitialized": true,
+    "fresh_episode_candidate_residual_donor_neutral_foreign_rows_preserved": true,
+    "pre_source_world_steps": 0,
+    "study_partner_samples": {
+      "E": 1,
+      "F": 2
+    },
+    "entity_reference_capacity_unchanged": 5,
+    "birth_capacity_frozen_at_initial_entities": true
+  },
+  "learning_contract": {
+    "founder_initialization_enabled": false,
+    "structured_field_readout_enabled": true,
+    "policy_decision_eligibility_schema": "sampled-categorical-causal-ancestry-score-v1",
+    "feedback_plasticity_eligibility_source": "sampled-policy-decision-v1",
+    "v0968_existing_field_credit_consumer_reused": true,
+    "v0975_tick0_lifecycle_repair_reused": true,
+    "v0982_fresh_transient_learned_delta_readout_reused": true,
+    "fresh_episode_lifetime_parameter_destinations": [
+      "node_learned_bias_delta",
+      "edge_learned_forward_gate_delta"
+    ],
+    "new_learner_or_runtime_owner": false
+  },
+  "readout": {
+    "E_steps_per_source": 3,
+    "F_steps_per_source": 12,
+    "readout_keys_sha256": "26b09a03b46b09d0ae4ae7d7bb6abdeef61aea342d2b8b1c6396b364c47eebba",
+    "F_pre_permutations": 4,
+    "F_post_permutation_intact_cut_pairs": 4,
+    "post_intact_cut_common_random_context": true,
+    "paired_intact_cut_neutral_6d_surface_exact_required": true,
+    "literal_pre_metabolism_energy_descriptor_not_required": true,
+    "actual_surface_role_structure_and_source_reachability_required": true,
+    "paired_world_observation_surface_exact_required": true,
+    "readout_feedback_writes": false,
+    "post_intact_cut_common_fresh_transient_base": true,
+    "fresh_episode_restores_lifetime_learned_deltas_before_clone": true,
+    "learned_delta_cut_only": true
+  },
+  "typed_outcomes_in_precedence_order": [
+    "D0R_HELDOUT_READOUT_NOT_EVALUABLE",
+    "D0P_PREEXISTING_HELDOUT_COMPETENCE",
+    "D0A_EXPERIENCE_NOT_IDENTIFYING",
+    "D0B_IDENTIFYING_EXPERIENCE_NO_LEARNING_WRITE",
+    "D0C_IDENTIFYING_WRITE_NO_CAUSAL_HELDOUT_COMPETENCE",
+    "D1_COMPETENCE_WITHOUT_COMPETENCE_LINKED_CARRIER",
+    "D2_COMPETENCE_LINKED_CARRIER_READY_FOR_T"
+  ],
+  "primary_estimand": {
+    "E": "full 8-source seven-way typed histogram",
+    "F": "full 8-source seven-way typed histogram",
+    "D0R_retained": true,
+    "numeric_support_floor": null,
+    "conditional_counts_descriptive_only": true
+  },
+  "budget": {
+    "warmup_step_calls": 0,
+    "training_step_calls": 2048,
+    "readout_step_calls": 120,
+    "total_logical_task_step_calls": 2168,
+    "max_workers": 16
+  },
+  "execution_contract": {
+    "single_use_external_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v4",
+    "result_root_absent_at_freeze": true,
+    "root_creation_consumes_namespace": true,
+    "resume_forbidden": true,
+    "retry_forbidden": true,
+    "seed_replacement_forbidden": true,
+    "source_replacement_forbidden": true,
+    "horizon_extension_forbidden": true,
+    "raw_runner_no_D_classification": true,
+    "independent_assessor_required": true,
+    "run_only_after_clean_prereg_commit": true,
+    "full128_fresh_episode_preexec_required_before_freeze": true,
+    "v1_v2_v3_consumed_namespace_reuse_forbidden": true,
+    "preexec_full128_plus_all_readout_integration_required": true,
+    "preexec_scientific_outcome_read_forbidden": true
+  },
+  "mechanism_boundary": {
+    "ordinary86D": true,
+    "ordinary24D_carrier": true,
+    "typed_field_owner": true,
+    "NGLK": false,
+    "GenomeOrganization": false,
+    "founder_genesis_during_task": false,
+    "legacy_Knowledge_assistance": false,
+    "shared_reference_capacity_change": false,
+    "production_provenance_suppression": false,
+    "transfer_G_fitness_Selection": false
+  },
+  "source_identity": [
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/contract.py",
+      "sha256": "74b3433e41e71aa2c8386f2ea107baff0eafafae532ae1f17c7bea212db4877e"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/run_panel.py",
+      "sha256": "bbd2bb1882682764bcf5f3fcc81828f190ae2941436301fcf7fc0d65320bc777"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/fresh_episode.py",
+      "sha256": "ed9f7dee00ef1313d17b6919a9190eee6fe9bcc29a490a9bd58f86d136ea5f8a"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/assessor.py",
+      "sha256": "642938cbc54d14a05d9ffdfe05310b8cbc9b925ea378e19b3f607c797bd90533"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/preexec.py",
+      "sha256": "2516d5e03b46a458c3fafe5966b83af2531943ec1d69f43b28c57c8743a69224"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/preexec_full.json",
+      "sha256": "2df6d90fbc8fa6719811266c043dfa69c9baada87a7e4ba3e0338290e2b4c594"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/preexec_full.py",
+      "sha256": "5e872cdeebc02e702282ecfc53418567910acc866bcca3b0803c1dff84ffbae8"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/source_snapshot.npz",
+      "sha256": "10a17567f9f12a4a7c2d7deb1e364dc75a0deaf69249d525947fdde721c7955d"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/source_manifest.json",
+      "sha256": "ac7dc416bf0a34eeb686f0014f354d277f64c2429273421ac510c2ad60b34980"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/body_baseline.npz",
+      "sha256": "e1a3e5e825461d1bdba7b87a5362ddf49517ae50ebcf14aaa6fb0989c17e3cc2"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/body_baseline_manifest.json",
+      "sha256": "e969a7de20664cf3e7edf69e20683025950aa65ad5ea6c4db8b794949f31bad4"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/fresh_identity_audit.json",
+      "sha256": "4f1e1d2b0f22863b359a1b078b31ef5362cd84f000b71f73434793818cb8d0b2"
+    },
+    {
+      "path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/fresh_identity_audit.py",
+      "sha256": "27de731f5de80af6acab72d85dac32bd756867ab6d33e1f8c8e9a862b9c04657"
+    },
+    {
+      "path": "studies/cognition_structured_field_ef_fresh_transient_learned_delta_readout_preflight_v1/preflight.json",
+      "sha256": "0f4f64d9174fe3fc28bbc1124994bd2478d5dea9b6564f7303c43d7523038b67"
+    },
+    {
+      "path": "studies/cognition_structured_field_ef_fresh_transient_learned_delta_readout_preflight_v1/preflight.py",
+      "sha256": "c26454897a74d3823c088fb5b350a2fcaa4e63e42012cf34a463c7597c752255"
+    },
+    {
+      "path": "studies/cognition_structured_field_donor_source_cue_geometry_preflight_v1/preflight.json",
+      "sha256": "3f921539b381230d02934b478e9ecfba5dd8190f4dcd92fdf1eae28d6ba240c7"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "486efaa2ca7d10731409cec2376e50f24da61a71c46a253eeaa8777475dcad30"
+    },
+    {
+      "path": "src/se/subject_vm/structured_operation_field_readout.py",
+      "sha256": "6d8d014e60d4d5ff008a181c0f33a693292e349222e0f2555a34368b63f34257"
+    },
+    {
+      "path": "src/se/subject_vm/entity_relation_working_set.py",
+      "sha256": "be6972f21d1ef9d64a43cfb21d3909bbf807da3fccbb2c7a66641b0c49302ef4"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "95c4fdc8a2a59417d5526902898291b25325bab7af7747069f722eeffc6c0671"
+    },
+    {
+      "path": "src/se/runtime/share_settlement.py",
+      "sha256": "e98f7df1f8d9e04772244c43d55d64bcef20823cb19e61feb0f70e12298be0dd"
+    },
+    {
+      "path": "studies/cognition_structured_field_lifecycle_initialization_review_v1/review.json",
+      "sha256": "bf529f2b08e810c5316d5e969ad34680866f7bca35ee3bcab5422d31130a5c40"
+    },
+    {
+      "path": "studies/cognition_structured_field_ef_heldout_identity_lifecycle_review_v1/review.json",
+      "sha256": "10153a7acad0b573c9145e8b516534d659e4fe44acef6cacb30f794bb4a3bb77"
+    }
+  ],
+  "claim_boundary": "Fresh v4 source-conditioned donor representation only. D2 would qualify bounded learned E/F responsibility under frozen controlled task cues; it would not establish natural source prevalence, horizontal transfer, G composition, fitness benefit or Selection.",
+  "runner_sha256": "bbd2bb1882682764bcf5f3fcc81828f190ae2941436301fcf7fc0d65320bc777",
+  "assessor_sha256": "642938cbc54d14a05d9ffdfe05310b8cbc9b925ea378e19b3f607c797bd90533",
+  "canonical_sha256": "cebb6942f80af48a269b3df2fe1716a5784505eae5c72ca0c463a39cf87818ac"
+}

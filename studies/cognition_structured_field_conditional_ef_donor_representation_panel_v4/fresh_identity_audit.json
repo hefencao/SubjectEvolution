@@ -1,0 +1,46 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-fresh-identity-audit-v4",
+  "baseline_main": "2e971594",
+  "baseline_main_full": "2e971594503500986d090b64fc159f92b66d6822",
+  "E_task_seeds": [
+    983310001,
+    983310002,
+    983310003,
+    983310004,
+    983310005,
+    983310006,
+    983310007,
+    983310008
+  ],
+  "F_task_seeds": [
+    983320001,
+    983320002,
+    983320003,
+    983320004,
+    983320005,
+    983320006,
+    983320007,
+    983320008
+  ],
+  "baseline_tracked_repo_exact_seed_hits": 0,
+  "baseline_tracked_repo_hit_records": [],
+  "external_results_exact_seed_content_hits": 0,
+  "external_results_exact_seed_content_records": [],
+  "external_results_exact_seed_filename_hits": 0,
+  "external_results_exact_seed_filename_records": [],
+  "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v4",
+  "single_use_result_root_absent": true,
+  "consumed_result_roots": [
+    "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v1",
+    "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v2",
+    "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v3"
+  ],
+  "consumed_result_roots_reused": false,
+  "consumed_partial_raw_reused": false,
+  "audit_before_formal_H128_execution": true,
+  "seed_choice_read_no_task_outcomes": true,
+  "source_choice_read_no_task_outcomes": true,
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "canonical_sha256": "27cf91b8d7fc046db4d5711a38ed30506d924b48f88de2147ce72ed61c5630ce"
+}

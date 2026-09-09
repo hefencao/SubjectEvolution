@@ -1491,9 +1491,9 @@
     },
     {
       "id": "CAP-SUBJECT-UNIFIED-STRUCTURED-KNOWLEDGE-FLOW",
-      "status": "FRESH_TRANSIENT_LEARNED_DELTA_READOUT_QUALIFIED_FRESH_V4_PREREG_NEXT",
+      "status": "FRESH_V4_DONOR_PANEL_FROZEN_SINGLE_USE_RAW_NEXT",
       "maturity_level": "L2_DEVELOPMENT_SUPPORTED_PARTIAL_CHAIN",
-      "claim": "v0.982 mechanically qualifies a fresh cognition-episode heldout readout for the current learned-parameter D assay: all16 development units complete H128+readout while exact hereditary structure/world state and lifetime learned deltas are preserved; transient donor state is reinitialized through existing owner APIs. Learned-delta supply is nonzero on both axes (E5/F4).",
+      "claim": "v0.983 freezes a fresh-v4 source-conditioned E/F donor panel whose own full-H128 development preexec passes the fresh cognition-episode learned-delta readout boundary without shared capacity/provenance/runtime changes. Formal v4 donor Learning remains unexecuted/unclassified.",
       "source_docs": [
         "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md",
         "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
@@ -1530,7 +1530,8 @@
         "docs/迭代/v0.979_structured_field_conditional_EF_donor_representation_panel_v3预注册.md",
         "docs/迭代/v0.980_structured_field_conditional_EF_v3_raw_execution_invalid收口.md",
         "docs/迭代/v0.981_structured_field_EF_post_H128_reference_capacity_contention_source-first审查.md",
-        "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md"
+        "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md",
+        "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md"
       ],
       "evidence_ids": [
         "EVID-SUBJECT-KNOWLEDGE-POST-86D-EPISTEMIC-ADDRESSABILITY-ENGINEERING",
@@ -1578,9 +1579,10 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V3",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-V3-RAW-EXECUTION-INVALID",
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW",
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
       ],
-      "emergence_role": "The post-H128 assay-boundary debt is mechanically closed without expanding reference capacity or suppressing ordinary provenance. Next is a fresh-v4 preregistration; donor competence remains unclassified.",
+      "emergence_role": "All currently known E/F assay apparatus debts are mechanically covered by the frozen v4 runner. The next informative step is one single-use raw execution, not another mechanism change.",
       "limits": [
         "0.292.0 / storage v16 / runtime v32 default-off shared implementation passed fresh bounded FULL 63/63 over 299 core files / 5 shards with zero failure/timeout.",
         "Disabled coefficient storage is zero-width/zero-payload; enabled full semantic width costs 768 bytes/entity (~96 MiB at 131072 entities) until a later parity-proven optimization exists.",
@@ -1606,7 +1608,8 @@
         "v3 formal runner fails closed if remote heldout stable identities drift or leak into donor partner observation/working-set/structured-field training surface; v2 partial raw remains permanently unpooled.",
         "v0.980 consumed v3:15 final raw (E8/F7), one F4 post-H128 p0 reference-surface invalid, no raw panel/assessment; partial D classification forbidden.",
         "v0.981 development source4: external reference capacity4 equals F heldout count4; ordinary tick128 provenance writes training entity6 and evicts a heldout in 8/8 post arms despite learned-delta L1=0. This is source-first attribution, not formal donor evidence.",
-        "v0.982 fresh-transient readout is an assay-specific learned-parameter boundary, not authority to discard ThoughtEvent/trace/working-set memory globally; 16 development units/2168 steps passed with E5/F4 nonzero lifetime learned deltas and one real nonempty candidate-residual neutralization path."
+        "v0.982 fresh-transient readout is an assay-specific learned-parameter boundary, not authority to discard ThoughtEvent/trace/working-set memory globally; 16 development units/2168 steps passed with E5/F4 nonzero lifetime learned deltas and one real nonempty candidate-residual neutralization path.",
+        "v0.983 fresh-v4 target cebb6942f80af48a269b3df2fe1716a5784505eae5c72ca0c463a39cf87818ac freezes 16 units/2168 logical steps; prereg ran 16 development units only, read zero scientific outcomes and executed zero formal H128."
       ]
     },
     {

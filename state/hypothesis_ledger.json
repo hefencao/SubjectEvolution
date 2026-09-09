@@ -2881,7 +2881,7 @@
         }
       ],
       "next_experiment_ids": [
-        "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4"
+        "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW"
       ],
       "note": "v0.969 admits the generic default-off full-width final-field owner. Next is shared implementation/FULL, not another review and not E/F execution. Scalar direct delayed-credit remains explicitly outside the admitted Learning claim."
     },
@@ -6449,7 +6449,7 @@
     "otherwise_status": "HYPOTHESIS_ONLY"
   },
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW"
   ],
   "note": "v0.969 admits the default-off full-width graph-owned structured operation-field readout. Next is implementation with v16/v32/0.292 and bounded FULL; H128/transfer/G/Selection and scalar-specific Learning remain HOLD."
 }

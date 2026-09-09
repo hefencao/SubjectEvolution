@@ -1,0 +1,817 @@
+{
+  "schema": "se-cognition-structured-field-conditional-ef-v4-full128-fresh-episode-preexec-v1",
+  "status": "V4_FULL128_FRESH_EPISODE_PREEXEC_PASS_ZERO_FORMAL_H128",
+  "development_seeds": {
+    "E": [
+      982410001,
+      982410002,
+      982410003,
+      982410004,
+      982410005,
+      982410006,
+      982410007,
+      982410008
+    ],
+    "F": [
+      982420001,
+      982420002,
+      982420003,
+      982420004,
+      982420005,
+      982420006,
+      982420007,
+      982420008
+    ]
+  },
+  "units": [
+    {
+      "task": "E",
+      "source_ordinal": 0,
+      "development_seed": 982410001,
+      "training_steps": 128,
+      "logical_steps": 131,
+      "pre_readouts": 1,
+      "post_readouts": 2,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_after_reset_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_l1": 0.0,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 1,
+      "development_seed": 982410002,
+      "training_steps": 128,
+      "logical_steps": 131,
+      "pre_readouts": 1,
+      "post_readouts": 2,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "5b28ee401231a53c7e756f9ed30451a8ee1216c644345ccd999ba2b05af3b0e7",
+      "learned_after_reset_sha256": "5b28ee401231a53c7e756f9ed30451a8ee1216c644345ccd999ba2b05af3b0e7",
+      "learned_l1": 0.007019874570470819,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 2,
+      "development_seed": 982410003,
+      "training_steps": 128,
+      "logical_steps": 131,
+      "pre_readouts": 1,
+      "post_readouts": 2,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_after_reset_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_l1": 0.0,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 3,
+      "development_seed": 982410004,
+      "training_steps": 128,
+      "logical_steps": 131,
+      "pre_readouts": 1,
+      "post_readouts": 2,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "9492deddf63d7fc09b9cabffb4395c601d67e1d2f4b8fd0d8246f15b09ba3fae",
+      "learned_after_reset_sha256": "9492deddf63d7fc09b9cabffb4395c601d67e1d2f4b8fd0d8246f15b09ba3fae",
+      "learned_l1": 0.00041226375125091863,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 4,
+      "development_seed": 982410005,
+      "training_steps": 128,
+      "logical_steps": 131,
+      "pre_readouts": 1,
+      "post_readouts": 2,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "7b876972ee4d82f7dc59b11641502d297174f9cd35e22aafd53d65b9ecdf51f0",
+      "learned_after_reset_sha256": "7b876972ee4d82f7dc59b11641502d297174f9cd35e22aafd53d65b9ecdf51f0",
+      "learned_l1": 0.01923114398960024,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 5,
+      "development_seed": 982410006,
+      "training_steps": 128,
+      "logical_steps": 131,
+      "pre_readouts": 1,
+      "post_readouts": 2,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "dd0abfcd43456213e822c40e6c212d29502680a5cebe4d8d23aaa3329fac30f6",
+      "learned_after_reset_sha256": "dd0abfcd43456213e822c40e6c212d29502680a5cebe4d8d23aaa3329fac30f6",
+      "learned_l1": 2.151424220198095e-05,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 6,
+      "development_seed": 982410007,
+      "training_steps": 128,
+      "logical_steps": 131,
+      "pre_readouts": 1,
+      "post_readouts": 2,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_after_reset_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_l1": 0.0,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "E",
+      "source_ordinal": 7,
+      "development_seed": 982410008,
+      "training_steps": 128,
+      "logical_steps": 131,
+      "pre_readouts": 1,
+      "post_readouts": 2,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "928d9a366a5ac40fa481fc30576c45c4ba4775eb30a7101f139b3571d054ec5f",
+      "learned_after_reset_sha256": "928d9a366a5ac40fa481fc30576c45c4ba4775eb30a7101f139b3571d054ec5f",
+      "learned_l1": 0.0011605941544985399,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 0,
+      "development_seed": 982420001,
+      "training_steps": 128,
+      "logical_steps": 140,
+      "pre_readouts": 4,
+      "post_readouts": 8,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "7add6ee0b161030115ab7667eba83a1edd1ff29caa37d775951483e543cc99b8",
+      "learned_after_reset_sha256": "7add6ee0b161030115ab7667eba83a1edd1ff29caa37d775951483e543cc99b8",
+      "learned_l1": 6.882003239494505e-05,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 1,
+      "development_seed": 982420002,
+      "training_steps": 128,
+      "logical_steps": 140,
+      "pre_readouts": 4,
+      "post_readouts": 8,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "e9a3eed691b38c0ef6627ef0de6c9ba3e43a5a924b51f1ddd3664c075cf00df6",
+      "learned_after_reset_sha256": "e9a3eed691b38c0ef6627ef0de6c9ba3e43a5a924b51f1ddd3664c075cf00df6",
+      "learned_l1": 3.4949102918152564e-05,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 2,
+      "development_seed": 982420003,
+      "training_steps": 128,
+      "logical_steps": 140,
+      "pre_readouts": 4,
+      "post_readouts": 8,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "54c5b43a409781a34513f6d6aac2b9ba6a4140bca98c9b736d0565f683dc4d23",
+      "learned_after_reset_sha256": "54c5b43a409781a34513f6d6aac2b9ba6a4140bca98c9b736d0565f683dc4d23",
+      "learned_l1": 0.0001553742920350487,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 3,
+      "development_seed": 982420004,
+      "training_steps": 128,
+      "logical_steps": 140,
+      "pre_readouts": 4,
+      "post_readouts": 8,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_after_reset_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_l1": 0.0,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 4,
+      "development_seed": 982420005,
+      "training_steps": 128,
+      "logical_steps": 140,
+      "pre_readouts": 4,
+      "post_readouts": 8,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_after_reset_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_l1": 0.0,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 5,
+      "development_seed": 982420006,
+      "training_steps": 128,
+      "logical_steps": 140,
+      "pre_readouts": 4,
+      "post_readouts": 8,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_after_reset_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_l1": 0.0,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 6,
+      "development_seed": 982420007,
+      "training_steps": 128,
+      "logical_steps": 140,
+      "pre_readouts": 4,
+      "post_readouts": 8,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_after_reset_sha256": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+      "learned_l1": 0.0,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": false,
+          "last_staged_candidate_residuals": false,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": false,
+        "last_staged_present_before": false,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    },
+    {
+      "task": "F",
+      "source_ordinal": 7,
+      "development_seed": 982420008,
+      "training_steps": 128,
+      "logical_steps": 140,
+      "pre_readouts": 4,
+      "post_readouts": 8,
+      "readout_outcomes_all_unread": true,
+      "heldout_training_leakage_detected": false,
+      "learned_post_sha256": "1caf1664bad08f670799612dbb0f40f6b9c1b561d30329e89baa6562fc0244a6",
+      "learned_after_reset_sha256": "1caf1664bad08f670799612dbb0f40f6b9c1b561d30329e89baa6562fc0244a6",
+      "learned_l1": 0.021634488039126154,
+      "fresh_world_body_unchanged": true,
+      "fresh_after": {
+        "node_state_nonzero": 0,
+        "node_eligibility_nonzero": 0,
+        "edge_eligibility_nonzero": 0,
+        "policy_node_eligibility_nonzero": 0,
+        "policy_edge_eligibility_nonzero": 0,
+        "trace_valid": 0,
+        "thought_event_valid": 0,
+        "working_set_ids": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pending": {
+          "carried_recall": false,
+          "staged_candidate_residuals": true,
+          "last_staged_candidate_residuals": true,
+          "staged_emission_carriers": false,
+          "staged_emission_carrier_lifecycle": false
+        }
+      },
+      "candidate_residual": {
+        "staged_present_before": true,
+        "last_staged_present_before": true,
+        "staged_other_rows_unchanged": true,
+        "last_staged_other_rows_unchanged": true,
+        "staged_donor_neutral_after": true,
+        "last_staged_donor_neutral_after": true
+      },
+      "D_classification_performed": false
+    }
+  ],
+  "development_simulation_instances": 16,
+  "development_simulation_step_calls": 2168,
+  "candidate_residual_batch_exercised_units": 1,
+  "learned_positive_E_units": 5,
+  "learned_positive_F_units": 4,
+  "facts": {
+    "units16": true,
+    "development_seeds_disjoint_from_v4_formal": true,
+    "formal_result_root_absent": true,
+    "all_H128_complete": true,
+    "total_logical_steps2168": true,
+    "all_full_readouts_complete": true,
+    "all_readout_scientific_outcomes_unread": true,
+    "all_world_body_unchanged_by_fresh_episode": true,
+    "all_lifetime_learned_sha_exact_after_reset": true,
+    "all_transient_storage_zero_after_reset": true,
+    "all_working_set_owner_only_after_reset": true,
+    "candidate_residual_foreign_rows_preserved": true,
+    "candidate_residual_donor_neutral_after_reset": true,
+    "candidate_residual_nonempty_path_exercised": true,
+    "learned_positive_E_supply_present": true,
+    "learned_positive_F_supply_present": true,
+    "zero_heldout_training_leakage": true,
+    "no_D_classification": true,
+    "formal_H128_steps_zero": true,
+    "v1_v2_v3_partial_raw_unread": true,
+    "shared_runtime_change_false": true,
+    "capacity_or_provenance_change_false": true
+  },
+  "fact_passed": 22,
+  "fact_total": 22,
+  "formal_H128_steps": 0,
+  "formal_seeds_used": false,
+  "scientific_outcomes_read": false,
+  "v1_v2_v3_partial_raw_read": false,
+  "shared_runtime_change": false,
+  "canonical_sha256": "900a1c0b45cc2a3d5b379c4de68f59eb4cd44d217083a6fc956739e15b00f1d0"
+}

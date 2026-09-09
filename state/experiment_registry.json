@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT",
+  "active_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4",
   "next_experiment_ids": [
-    "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4"
+    "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW"
   ],
   "experiments": [
     {
@@ -60942,15 +60942,18 @@
     {
       "id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4",
       "type": "PREREGISTRATION",
-      "status": "PLANNED_FRESH_V4_FRESH_TRANSIENT_READOUT_PREREGISTRATION",
+      "status": "FROZEN_FRESH_V4_FULL128_FRESH_EPISODE_ZERO_FORMAL_H128_SINGLE_USE_RAW_NEXT",
       "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
       "new_mechanism": false,
       "purpose": "Freeze a fresh v4 E/F donor representation panel using the existing v0.975 source/task semantics and a qualified fresh-transient donor readout episode that retains only exact hereditary structure plus lifetime feedback-plasticity learned deltas.",
       "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT",
-      "source_doc": "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md",
+      "source_doc": "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
       "context_docs": [
-        "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md",
-        "studies/cognition_structured_field_ef_fresh_transient_learned_delta_readout_preflight_v1/preflight.json"
+        "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/target.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/preexec_full.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/fresh_identity_audit.json",
+        "docs/迭代/v0.982_structured_field_EF_fresh_transient_learned_delta_readout机械预检.md"
       ],
       "exploration_refs": [],
       "stop_conditions": [
@@ -60962,18 +60965,132 @@
         "No shared capacity/scorer/Learning/provenance change and no transfer/G/fitness/Selection."
       ],
       "protocol": {
-        "formal_H128_authorized_after_clean_prereg_only": true,
-        "fresh_seed_and_root_required": true,
-        "full128_fresh_episode_preexec_required": true,
-        "shared_runtime_change_authorized": false,
-        "v3_partial_raw_pooling": false
+        "target_path": "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/target.json",
+        "target_canonical_sha256": "cebb6942f80af48a269b3df2fe1716a5784505eae5c72ca0c463a39cf87818ac",
+        "runner_sha256": "bbd2bb1882682764bcf5f3fcc81828f190ae2941436301fcf7fc0d65320bc777",
+        "assessor_sha256": "642938cbc54d14a05d9ffdfe05310b8cbc9b925ea378e19b3f607c797bd90533",
+        "source_snapshot_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+        "source_count_per_axis": 8,
+        "E_source_generation": 4096,
+        "E_source_ordinals": [
+          4,
+          8,
+          52,
+          55,
+          69,
+          80,
+          82,
+          89
+        ],
+        "F_source_generation": 1024,
+        "F_source_ordinals": [
+          11,
+          47,
+          67,
+          129,
+          139,
+          150,
+          216,
+          217
+        ],
+        "F_tick0_qualified_pool": 12,
+        "task_units": 16,
+        "H": 128,
+        "warmup_step_calls": 0,
+        "training_step_calls": 2048,
+        "readout_step_calls": 120,
+        "total_logical_task_step_calls": 2168,
+        "max_workers": 16,
+        "post_H128_fresh_donor_cognition_episode": true,
+        "fresh_episode_lifetime_parameter_destinations": [
+          "node_learned_bias_delta",
+          "edge_learned_forward_gate_delta"
+        ],
+        "post_intact_cut_common_fresh_transient_base": true,
+        "candidate_residual_donor_neutral_foreign_rows_preserved": true,
+        "shared_reference_capacity_change": false,
+        "production_provenance_suppression": false,
+        "preexec_full_canonical_sha256": "900a1c0b45cc2a3d5b379c4de68f59eb4cd44d217083a6fc956739e15b00f1d0",
+        "preexec_full": "22/22 facts; 16 development units; 2168 logical steps; outcome unread",
+        "preexec_checks": "50/50",
+        "fresh_identity_audit_canonical_sha256": "27cf91b8d7fc046db4d5711a38ed30506d924b48f88de2147ce72ed61c5630ce",
+        "formal_E_seeds": [
+          983310001,
+          983310002,
+          983310003,
+          983310004,
+          983310005,
+          983310006,
+          983310007,
+          983310008
+        ],
+        "formal_F_seeds": [
+          983320001,
+          983320002,
+          983320003,
+          983320004,
+          983320005,
+          983320006,
+          983320007,
+          983320008
+        ],
+        "single_use_result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v4",
+        "result_root_absent_at_freeze": true,
+        "fresh_H128_steps_in_prereg": 0,
+        "raw_execution_authorized_after_clean_prereg_commit": true,
+        "transfer_G_fitness_Selection": false
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT"
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned fresh-v4 preregistration only. No v4 formal H128 exists yet.",
+      "result_summary": "Fresh v4 source-conditioned E/F panel is frozen. The scientific E/F/D contract is unchanged, but post-H128 intact/cut readout now starts from one common fresh donor cognition episode that preserves exact world/body, hereditary source, and lifetime node/edge learned deltas while reinitializing transient donor owners. v4 itself passed 22/22 full-run development facts and 50/50 static freeze checks with zero formal H128 and zero preexec outcome reads. Next is one single-use raw execution only.",
+      "next_experiment_ids": [
+        "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW"
+      ]
+    },
+    {
+      "id": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW",
+      "type": "RAW_EXECUTION",
+      "status": "PLANNED_FRESH_V4_SINGLE_USE_RAW_EXECUTION",
+      "evidence_class": "RAW_EXECUTION",
+      "new_mechanism": false,
+      "purpose": "Execute the exact v0.983 frozen 16-unit fresh-v4 structured-field E/F H128 panel once, writing raw outcomes only and performing no D classification.",
+      "parent_experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4",
+      "source_doc": "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
+      "context_docs": [
+        "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/target.json"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Run only from the clean canonical v0.983 preregistration commit whose source identities match target.json.",
+        "Create the external v4 result root exactly once; root creation consumes the namespace even if execution becomes invalid.",
+        "Use --max-workers 16 exactly; no retry, resume, seed replacement, source replacement or horizon extension.",
+        "Raw runner must not perform D classification or inspect results to alter the panel.",
+        "Any worker/fixture/identity/fresh-episode failure produces EXECUTION_INVALID_NO_RERUN.",
+        "Do not run transfer, G, fitness or Selection in the raw execution unit."
+      ],
+      "protocol": {
+        "target_canonical_sha256": "cebb6942f80af48a269b3df2fe1716a5784505eae5c72ca0c463a39cf87818ac",
+        "runner_sha256": "bbd2bb1882682764bcf5f3fcc81828f190ae2941436301fcf7fc0d65320bc777",
+        "task_units": 16,
+        "total_logical_task_step_calls": 2168,
+        "max_workers": 16,
+        "single_use": true,
+        "assessment_in_runner": false,
+        "result_root": "/home/unkloser/projects/SubjectEvolution-results/cognition_structured_field_conditional_ef_donor_representation_v4",
+        "result_root_consumed": false,
+        "resume_retry_replacement_forbidden": true
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned single-use fresh-v4 raw execution only.",
       "next_experiment_ids": []
     }
   ]

@@ -4,18 +4,18 @@
 
 当前 machine state 唯一入口是 `state/governance_manifest.json` 与 canonical registries。跨迭代功能/价值导航见 `docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md`。
 
-v0.982 已完成 structured-field E/F fresh-transient learned-delta readout 机械预检；没有复用任何 consumed formal family，没有D分类，也没有shared runtime修改。
+v0.983 已冻结fresh-v4 structured-field E/F donor representation panel；formal H128仍为0，没有shared runtime/scorer/capacity/provenance修改。
 
-v0.981 已证明v3 F4 invalid来自训练期 ThoughtEvent provenance 与4个heldout references争用仅4个external working-set slots。v0.982因此没有扩capacity或屏蔽provenance，而是把heldout readout定义成新的donor cognition episode：world/body不动，storage row经existing lifecycle API fresh-init后byte-exact重装同一hereditary source，只恢复 `node_learned_bias_delta` 与 `edge_learned_forward_gate_delta`；trace/ThoughtEvent/working-set按owner API重置。若candidate-residual batch存在，只把donor row改成existing neutral absent编码，foreign rows保持byte-exact。
+v4继续exact v0.975 source与既有E/F任务合同，但把v0.982资格化的fresh donor cognition episode直接接入冻结runner：H128结束后保留world/body、exact hereditary source与`node_learned_bias_delta`/`edge_learned_forward_gate_delta`，重置donor transient storage/trace/ThoughtEvent/working-set；candidate-residual若存在只neutralize donor row，foreign rows保持byte-exact。post intact/cut从同一fresh base clone，cut只归零两个learned deltas。
 
-结果：16/16 development units完成完整H128+readout，共2168 logical steps；facts **21/21**。reset前16/16确有transient state，reset后donor dynamic/eligibility/trace/ThoughtEvent为fresh-zero、working-set owner-only，world/body exact unchanged。nonzero lifetime learned deltas **9/16**，E **5/8**、F **4/8**；真实nonempty candidate-residual路径覆盖1 unit并通过donor-neutral/foreign-preserve检查。
+v4自身full preexec实际跑完16 development units的完整H128+全部readout：**22/22 facts、2168 logical steps**；真实nonempty candidate-residual路径覆盖1 unit，E/F nonzero learned-delta supply分别5/8与4/8，preexec scientific outcome read=0。static freeze checks **50/50**。
 
-artifact：`studies/cognition_structured_field_ef_fresh_transient_learned_delta_readout_preflight_v1/preflight.json`，canonical `1b46e178832c00ef31fda37d91f40c6ba169ccef8ad268425f9d2180e50edf78`。
+fresh formal seeds为E `983310001..008`、F `983320001..008`。exact numeric-token freshness audit对baseline repo、external result内容和文件名均0命中，新v4 root不存在。
 
-这只关闭当前learned-parameter D assay的episode-boundary债，不表示ThoughtEvent/trace/working-set等memory在一般能力中不重要。
+frozen target canonical：`cebb6942f80af48a269b3df2fe1716a5784505eae5c72ca0c463a39cf87818ac`；runner `bbd2bb1882682764bcf5f3fcc81828f190ae2941436301fcf7fc0d65320bc777`；assessor `642938cbc54d14a05d9ffdfe05310b8cbc9b925ea378e19b3f607c797bd90533`。
 
-active：`PREFLIGHT_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_EF_FRESH_TRANSIENT_LEARNED_DELTA_READOUT`
+active：`PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4`
 
-next：`PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4`
+next：`EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW`
 
-fresh v4 freeze前必须由v4自身runner再次跑满16×H128 development preexec，并实际覆盖nonempty candidate-residual donor-neutralization。v1/v2/v3 consumed roots/seeds和partial raw永久禁止复用；transfer/G/fitness/Selection继续HOLD。
+下一步只能从clean canonical prereg commit调用冻结runner一次；root创建即永久consume。raw runner不做D分类，只有16/16完整raw才允许独立assessor。v1/v2/v3 consumed families继续禁止复用；transfer/G/fitness/Selection继续HOLD。

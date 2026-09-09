@@ -34932,6 +34932,44 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-POST-H128-REFERENCE-CAPACITY-CONTENTION-REVIEW"
       ],
       "claim_boundary": "Development/mechanical episode-boundary qualification only. It does not classify donor competence, pool v3 partial raw, or imply that transient cognition/memory is globally unnecessary."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4",
+      "evidence_class": "SOURCE_CONDITIONED_PREREGISTRATION",
+      "status": "FROZEN_FRESH_V4_ZERO_FORMAL_H128_SINGLE_USE_RAW_NEXT",
+      "source_doc": "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
+      "simulation_runs": 16,
+      "simulation_step_calls": 2168,
+      "formal": false,
+      "findings": {
+        "target_canonical_sha256": "cebb6942f80af48a269b3df2fe1716a5784505eae5c72ca0c463a39cf87818ac",
+        "runner_sha256": "bbd2bb1882682764bcf5f3fcc81828f190ae2941436301fcf7fc0d65320bc777",
+        "assessor_sha256": "642938cbc54d14a05d9ffdfe05310b8cbc9b925ea378e19b3f607c797bd90533",
+        "source_snapshot_semantic_sha256": "ea11d9239e248848315075ca0bcb80fe8ec1fc3f61459c1e26266709a827875c",
+        "preexec_full_canonical_sha256": "900a1c0b45cc2a3d5b379c4de68f59eb4cd44d217083a6fc956739e15b00f1d0",
+        "preexec_facts": "22/22",
+        "preexec_checks": "50/50",
+        "fresh_identity_audit_canonical_sha256": "27cf91b8d7fc046db4d5711a38ed30506d924b48f88de2147ce72ed61c5630ce",
+        "formal_H128_steps": 0,
+        "preexec_scientific_outcome_reads": 0,
+        "single_use_result_root_absent": true
+      },
+      "artifacts": [
+        "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/target.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/contract.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/run_panel.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/fresh_episode.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/assessor.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/preexec.py",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/preexec_full.json",
+        "studies/cognition_structured_field_conditional_ef_donor_representation_panel_v4/fresh_identity_audit.json"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT"
+      ],
+      "claim_boundary": "Fresh-v4 preregistration/mechanical evidence only. It authorizes one frozen raw execution but does not classify donor competence, reuse consumed partial raw, or establish transfer/G/fitness/Selection."
     }
   ]
 }

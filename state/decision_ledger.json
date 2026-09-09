@@ -10976,6 +10976,18 @@
         "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT"
       ],
       "next_p0": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4"
+    },
+    {
+      "id": "DEC-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4",
+      "experiment_id": "PREREGISTER_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4",
+      "status": "FROZEN_FRESH_V4_SINGLE_USE_H128_RAW_EXECUTION_NEXT",
+      "source_doc": "docs/迭代/v0.983_structured_field_conditional_EF_donor_representation_panel_v4预注册.md",
+      "decision": "Freeze fresh v4 with the unchanged v0.975 source/task contracts plus the v0.982-qualified fresh donor cognition-episode boundary. Post intact/cut arms share one fresh transient base; intact retains lifetime learned deltas and cut differs only by zeroing them. Execute the raw runner once next; no capacity/provenance/runtime change, transfer, G or Selection.",
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-EF-FRESH-TRANSIENT-LEARNED-DELTA-READOUT-PREFLIGHT",
+        "EVID-SUBJECT-NN-STRUCTURED-FIELD-CONDITIONAL-EF-DONOR-PREREGISTRATION-V4"
+      ],
+      "next_p0": "EXECUTE_GENERIC_SUBJECT_VM_STRUCTURED_FIELD_CONDITIONAL_EF_DONOR_REPRESENTATION_PANEL_V4_RAW"
     }
   ]
 }
