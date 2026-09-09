@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+  "active_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
   "next_experiment_ids": [
-    "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT"
+    "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
   ],
   "experiments": [
     {
@@ -59900,13 +59900,14 @@
     {
       "id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
       "type": "MECHANICAL_PREFLIGHT",
-      "status": "PLANNED_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT_MECHANICAL_PREFLIGHT",
+      "status": "COMPLETE_TYPED_FIELD_MECHANICS_QUALIFIED_REFERENCE_CANONICAL_SAMPLING_REQUIRED_EXISTING_CAUSAL_CREDIT_REUSED_SHARED_ADMISSION_REVIEW_NEXT",
       "evidence_class": "MECHANICAL_PREFLIGHT",
       "new_mechanism": false,
       "purpose": "Study-local zero-world mechanical preflight for the selected typed descriptor field readout: prove fixed-enum reachability without per-option node hosts, dynamic-reference permutation equivariance, task-blind counter-based exploration, Action authority preservation, separate continuous value, exact field score-function eligibility/causal-trace credit, legacy codebook/ThoughtToken compatibility, and vectorized bounded cost before any shared mechanism admission.",
       "parent_experiment_id": "DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
-      "source_doc": "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+      "source_doc": "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
       "context_docs": [
+        "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
         "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
         "docs/迭代/v0.966_operation_codebook_dynamic_parameter_choice_representation_source-first审查.md",
         "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
@@ -59926,18 +59927,81 @@
       ],
       "protocol": {
         "simulation_runs_authorized": 0,
-        "source_first_only": true,
-        "parent_artifact_sha256": "736abc39522efb15d13d9a0bebde883f5e1dff504d92a8778eb1254f99cc7ccb",
-        "study_local_prototype_only": true,
-        "new_mechanism_admitted": false,
-        "production_default_change_authorized": false
+        "simulation_step_calls": 0,
+        "fresh_identity_runs": 0,
+        "shared_runtime_change": false,
+        "artifact_canonical_sha256": "3cc7cc4736cbe482b3fac38fa8aab2c039c332ba4c85c03e62152d268493a34e",
+        "source_facts": "30/30",
+        "contracts": "20/20",
+        "enum_all_options_reachable_without_per_option_node_hosts": true,
+        "enum_zero_score_uniform_exploration": true,
+        "reference_score_permutation_equivariant": true,
+        "raw_inverse_cdf_pathwise_permutation_safe": false,
+        "reference_structural_canonical_sampling_required": true,
+        "stable_id_in_semantic_score": false,
+        "ordinary_action_rng_unchanged": true,
+        "field_score_function_gradient_exact": true,
+        "existing_activation_causal_trace_reused": true,
+        "existing_feedback_plasticity_reused": true,
+        "new_persistent_field_learner_required": false,
+        "input_width": 86,
+        "trace_width": 24,
+        "selected_reference_bytes_per_entity": 768,
+        "full_graph_reruns_per_option": 0,
+        "shared_runtime_change_authorized": false,
+        "H128_authorized": false,
+        "next_p0": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
       },
       "development_seeds": [],
       "evidence_ids": [
-        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN",
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
       ],
       "formal_evidence": false,
-      "result_summary": "Planned study-local mechanical preflight only; no shared implementation or E/F execution is authorized.",
+      "result_summary": "Study-local mechanics qualify the selected typed field readout. A single graph contributor can score all five fixed enum coordinates; zero scores produce exact uniform exploration and 4096 deterministic samples cover all 5 options. Shared reference scores/probabilities are exactly slot-permutation equivariant, but the existing ordered inverse-CDF kernel is not pathwise coupled under slot permutation; stable structural IDs must therefore canonicalize sampling order (or an equivalent option-keyed counter must be used) without entering semantic scores. Target/argument score gradients decompose exactly, current activation causal trace matches finite differences for node/edge parameters, and existing feedback plasticity consumes the resulting marks. 86D/24D/legacy candidate/packet controls remain unchanged; shared mechanism admission is still separate.",
+      "next_experiment_ids": [
+        "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+      ]
+    },
+    {
+      "id": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+      "type": "SOURCE_FIRST_ARCHITECTURE_REVIEW",
+      "status": "PLANNED_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_REVIEW",
+      "evidence_class": "SOURCE_ARCHITECTURE_REVIEW",
+      "new_mechanism": false,
+      "purpose": "Decide whether and exactly how to admit the mechanically-qualified typed structured operation-field readout as a shared SubjectVM mechanism, including whole-node structural ownership, mutation/recombination/checkpoint semantics, reference sampling counter/canonicalization, eligibility accumulation, scalar provenance, legacy-codebook coexistence and CPU/GPU vectorized layout.",
+      "parent_experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "source_doc": "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
+      "context_docs": [
+        "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
+        "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_AUTHORITY.md",
+        "docs/alignment/SUBJECT_GENOME_DEVELOPMENT_AUTHORITY.md",
+        "docs/alignment/SUBJECT_CAPABILITY_VALUE_MAP.md"
+      ],
+      "exploration_refs": [],
+      "stop_conditions": [
+        "Zero Simulation/source-first only; do not implement shared runtime in the review.",
+        "Readout coefficients must stay within SubjectGraph structural ownership and whole-locus heredity; do not append a second policy genome.",
+        "Stable entity ID may canonicalize reference sampling identity but cannot enter descriptors or semantic scores.",
+        "Field eligibility must compose with ordinary Action eligibility without overwrite, hidden priority or new reward/value semantics.",
+        "Legacy exact candidate/pre-mask route remains explicit control; no silent semantic replacement or checkpoint reinterpretation.",
+        "CPU/GPU layouts must remain bounded/vectorizable; low-rank may be admitted only as an optional optimization after semantic reference behavior is preserved.",
+        "No H128/transfer/G/Selection until shared mechanism implementation and its own validation are complete."
+      ],
+      "protocol": {
+        "simulation_runs_authorized": 0,
+        "source_first_only": true,
+        "parent_artifact_sha256": "3cc7cc4736cbe482b3fac38fa8aab2c039c332ba4c85c03e62152d268493a34e",
+        "new_mechanism_admitted": false,
+        "shared_runtime_change_authorized": false
+      },
+      "development_seeds": [],
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT"
+      ],
+      "formal_evidence": false,
+      "result_summary": "Planned shared-mechanism admission review only; implementation remains unauthorized.",
       "next_experiment_ids": []
     }
   ]

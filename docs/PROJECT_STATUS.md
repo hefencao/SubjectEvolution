@@ -8,43 +8,43 @@
 
 ## 1. 当前任务
 
-v0.967 已完成 graph-owned structured operation-field readout 设计。三类候选都做了source-level比较：dense per-field heads 对 fixed physical enum 合法但不能直接用于dynamic target；low-rank可省storage/compute但rank与option embedding会引入新的几何先验，因此只保留为后续parity-proven优化；一般owner选择 **typed descriptor-conditioned shared scorer**。
+v0.968 已完成 typed structured operation-field readout 的 study-local机械预检。30/30 source facts、20/20 contracts通过，0 Simulation / 0 world step / 0 shared runtime change。固定ENUM可由一个graph contributor同时产生5个不同logit；zero-score是exact `[0.2]*5`，4096 deterministic draws覆盖5/5 physical options，因此“备选项是否存在”不再依赖per-option node host。
 
-核心不是“给E/F一个四分类头”，而是冻结不同physical field应有的不同symmetry：fixed raw/energy coordinate是稳定actuator ABI，可完整暴露所有categorical choices；entity target是动态reference set，必须使用同一shared scorer，slot index与numeric stable ID不得进入semantic score；continuous amount独立于categorical coordinate。统一数学形式为 `q_f = graph_state × graph-owned readout coefficients`、`score_i = neutral descriptor_i · q_f`。
+动态REFERENCE的shared scorer也通过score/probability slot-permutation exact equivariance，但发现一个必须在shared implementation前修正的随机边界：existing ordered inverse-CDF categorical sampler对slot permutation并非pathwise stable-target invariant。固定counterexample subject2在两种slot order分别选中9001/9004。study-local只在sampling boundary按stable structural ID canonicalize valid options，score保持ID-blind；修复后同counter两种slot order均选中stable target9003且random key exact一致。
 
-Learning不新增第二persistent learner：field categorical draw复用ordinary Action已有的score-function eligibility数学，再通过current-tick activation causal trace把target/argument component分别映回现有node/edge policy eligibility，之后仍由graph-owned feedback modulation更新existing learned bias/edge gates。pre-mask hypothetical candidate route与final actuation显式拆开，legacy codebook继续作为control。
+field Learning也已接上现有owner：target/argument score-function component可分别重构并精确相加；arbitrary field node-state adjoint经existing activation causal trace对node bias与edge forward-gate的analytic gradient分别 `0.0187327 / 0.1049032`，finite difference `0.0187302 / 0.1049040`；existing feedback plasticity随后实际更新3个现有learned targets。无需第二persistent field learner。
 
-active experiment：`DESIGN_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
+active experiment：`PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
 
-next：`PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT`
+next：`REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST`
 
 ## 2. 当前网络结构
 
-- unified SubjectGraph input仍为86D fact-only；ObjectiveItem candidate-context derived echo保持OFF。
-- ordinary Action仍由graph continuous potentials叠加到policy logits，再由existing physical mask + counter-based categorical sampler选择；新field readout不能改变Action。
-- selected readout设计直接从current graph node state形成field query，不使用24D operation-token coordinate作为parameter code。
-- fixed ENUM field完整暴露physical coordinate identity但不带task answer；dynamic REFERENCE field对option rows共享同一scorer，stable ID只在sample后作为sidecar；SCALAR value独立projection。
-- existing policy-decision eligibility / causal activation trace / feedback plasticity继续是lifetime Learning owner；首版不新增target/argument learned tensor。
-- legacy candidate/pre-mask exact codebook、24D ThoughtToken/epistemic packet、86D input均保持compatibility control。
+- current production仍是86D fact-only input、24D ThoughtToken、legacy Action ports8..15、argument ports16/17/18/22/23；本轮没有修改这些shared bytes。
+- proposed typed readout机械reference：ENUM physical identity basis、REFERENCE shared neutral descriptor scorer、SCALAR separate projection。
+- dynamic reference score不读取stable ID/slot；stable ID只在sampling boundary用于structural canonical order和sampled sidecar materialization。
+- field categorical sample使用stateless counter identity，不改变ordinary Action draw/key。
+- field score component可投影到existing policy eligibility carrier，并继续由current graph-owned feedback plasticity更新node learned bias/edge learned gate。
+- legacy pre-mask candidate codebook继续是compatibility/control owner。
 
 ## 3. 当前能力边界
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| ordinary Action continuous evidence → discrete choice | production existing | FOUNDATION |
-| literal axis-complete donor vocabulary | deep U0 262,144 births E/F=0 | STOP same-geometry search |
-| dense per-field output | fixed enum合理，dynamic reference slot-specific | ENUM special case only |
-| low-rank latent field readout | 可压缩，但rank/embedding可能成为新先验 | DEFER optimization |
-| option-conditioned shared reference scorer | symmetry/owner/credit合同已冻结 | **SELECTED DESIGN** |
-| continuous value | 与categorical coordinate分离 | SELECTED DESIGN |
-| field causal Learning | 复用score-function + causal trace + existing plasticity | DESIGN-SUPPORTED / mechanics pending |
-| receiver learned-content use | v0.904/v0.906 component positive | POSITIVE bounded |
-| directional communication Selection | C8e clean negative | HOLD |
-| E/F H128, transfer, G | field mechanism尚未mechanically qualified | HOLD |
+| fixed ENUM all-option reachability | one contributor→5 logits；zero-score5/5探索 | MECHANICALLY QUALIFIED |
+| dynamic reference score permutation | exact | MECHANICALLY QUALIFIED |
+| raw ordered categorical pathwise permutation | counterexample exists | GAP LOCATED |
+| stable-sidecar canonical reference sampling | same stable target under slot permutation | MECHANICALLY QUALIFIED refinement |
+| field target/argument credit decomposition | exact component sum/cuts | MECHANICALLY QUALIFIED |
+| field adjoint→existing causal trace | node/edge finite-difference pass | MECHANICALLY QUALIFIED |
+| existing feedback plasticity reuse | 3 learned targets updated | MECHANICALLY QUALIFIED |
+| full descriptor current-scale cost | 768 B/entity, ~222 illustrative multiplies, 0 graph reruns/option | BOUNDED reference |
+| shared structural owner | storage/mutation/checkpoint/RNG/GPU未准入 | **ACTIVE REVIEW NEXT** |
+| E/F H128 / transfer / G / Selection | shared mechanism未落地 | HOLD |
 
 ## 4. 下一动作
 
-做 zero-world / study-local structured-field readout mechanical preflight，不改shared runtime：验证5-way ENUM不需per-option node host即可全部可达且zero-score为task-blind uniform exploration；REFERENCE row/sidecar permutation exact equivariant且hidden G receiver-room不泄漏；Action output/RNG exact unchanged；target/argument field draws使用独立counter identity；continuous value与coordinate分离；field score-function eligibility可exact重构并分别cut target/argument，且可沿existing causal trace落回node/edge learned target；86D、24D packet、legacy pre-mask route保持exact；最后量化vectorized memory/compute。若这些mechanics任一不成立，不进入shared implementation。
+做shared mechanism admission source review，不运行Simulation。需要冻结：readout coefficients怎样成为whole-node structural allele而不是第二policy genome；mutation/recombination/checkpoint/clone语义；reference production究竟用bounded vectorized stable-sort还是option-keyed counter；field eligibility如何与ordinary Action eligibility additive coexist而不overwrite；scalar derivative/provenance最小ABI；legacy pre-mask route mutual-exclusion/compatibility；CPU/GPU SoA布局与实际成本。只有一般价值、owner边界和实现成本都成立，才准入shared implementation。
 
 ## 5. 类型化任务进度树
 

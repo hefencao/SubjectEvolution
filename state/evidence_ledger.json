@@ -34156,6 +34156,60 @@
         "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK"
       ],
       "claim_boundary": "Zero-Simulation design evidence. It selects symmetry/ownership/credit contracts for a general final-actuator structured field readout, but does not implement the mechanism, add observation facts, qualify E/F Learning, alter ThoughtToken/packet semantics, or authorize transfer/G/Selection."
+    },
+    {
+      "id": "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-PREFLIGHT",
+      "experiment_id": "PREFLIGHT_GENERIC_SUBJECT_VM_GRAPH_OWNED_STRUCTURED_OPERATION_FIELD_READOUT",
+      "evidence_class": "MECHANICAL_PREFLIGHT",
+      "status": "TYPED_FIELD_MECHANICS_QUALIFIED_SHARED_ADMISSION_REVIEW_NEXT",
+      "source_doc": "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "3cc7cc4736cbe482b3fac38fa8aab2c039c332ba4c85c03e62152d268493a34e",
+        "source_facts": "30/30",
+        "contracts": "20/20",
+        "enum_zero_score_probabilities": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        "enum_zero_score_sample_counts_4096": [
+          779,
+          852,
+          793,
+          805,
+          867
+        ],
+        "uncanonicalized_reference_counterexample": {
+          "subject_id": 2,
+          "original_selected_id": 9001,
+          "permuted_selected_id": 9004
+        },
+        "canonical_reference_selected_id": 9003,
+        "canonical_reference_permuted_selected_id": 9003,
+        "analytic_node0_bias_gradient": 0.018732716425759105,
+        "numeric_node0_bias_gradient": 0.018730242135056585,
+        "analytic_edge0_gate_gradient": 0.10490321354743068,
+        "numeric_edge0_gate_gradient": 0.10490401066598487,
+        "existing_plasticity_updated_targets": 3,
+        "selected_reference_bytes_per_entity": 768,
+        "full_graph_reruns_per_option": 0,
+        "next_component": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST"
+      },
+      "artifacts": [
+        "docs/迭代/v0.968_graph_owned_structured_operation_field_readout机械预检.md",
+        "studies/cognition_structured_operation_field_readout_preflight_v1/preflight.json",
+        "studies/cognition_structured_operation_field_readout_preflight_v1/preflight.py",
+        "studies/cognition_structured_operation_field_readout_preflight_v1/test_preflight.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-NN-STRUCTURED-OPERATION-FIELD-READOUT-DESIGN"
+      ],
+      "claim_boundary": "Zero-world study-local mechanics only. It qualifies readout/sampling/credit/cost mechanics and identifies the reference sampling canonicalization requirement. It does not alter shared runtime, prove E/F cue sufficiency or learning, retire the legacy codebook, or authorize transfer/G/Selection."
     }
   ]
 }

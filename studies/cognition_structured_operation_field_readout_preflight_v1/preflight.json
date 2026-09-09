@@ -1,0 +1,239 @@
+{
+  "schema": "se-cognition-structured-operation-field-readout-preflight-v1",
+  "status": "TYPED_FIELD_MECHANICS_QUALIFIED_REFERENCE_PATHWISE_PERMUTATION_REQUIRES_STRUCTURAL_CANONICAL_SAMPLING_ORDER_EXISTING_CAUSAL_CREDIT_REUSED_SHARED_MECHANISM_ADMISSION_REVIEW_NEXT",
+  "source_facts": {
+    "parent_design_exact": true,
+    "enum_all_five_logits_from_one_graph_contributor": true,
+    "enum_all_options_positive_probability": true,
+    "zero_score_enum_uniform_exact": true,
+    "zero_score_enum_sample_covers_all_five": true,
+    "reference_scores_permute_exact": true,
+    "reference_probabilities_permute_exact": true,
+    "raw_inverse_cdf_pathwise_permutation_counterexample_found": true,
+    "canonical_reference_selected_stable_id_pathwise_invariant": true,
+    "canonical_reference_random_key_exact": true,
+    "hidden_room_not_in_preaction_score_path": true,
+    "ordinary_action_exact_after_field_sampling": true,
+    "scalar_separate_from_enum_logits": true,
+    "scalar_clip_derivative_finite": true,
+    "field_score_gradient_matches_finite_difference": true,
+    "joint_field_adjoint_is_component_sum": true,
+    "target_cut_is_argument_component": true,
+    "argument_cut_is_target_component": true,
+    "existing_causal_trace_present": true,
+    "field_bias_gradient_matches_causal_finite_difference": true,
+    "field_edge_gradient_matches_causal_finite_difference": true,
+    "existing_feedback_plasticity_consumes_field_marks": true,
+    "current_input_width_86": true,
+    "current_trace_width_24": true,
+    "legacy_candidate_ports_unchanged": true,
+    "bounded_no_graph_reruns": true,
+    "vectorized_contraction_shape_bounded": true,
+    "zero_simulation": true,
+    "zero_world_steps": true,
+    "shared_runtime_unchanged": true
+  },
+  "source_fact_passed": 30,
+  "source_fact_total": 30,
+  "contracts": {
+    "stable_id_used_for_reference_sampling_order_not_score": true,
+    "reference_slot_index_not_in_score": true,
+    "reference_pathwise_permutation_coupling_required": true,
+    "physical_enum_identity_allowed": true,
+    "hidden_answer_forbidden": true,
+    "neutral_exploration_required": true,
+    "field_rng_must_not_mutate_action_rng": true,
+    "target_and_argument_credit_separable": true,
+    "existing_causal_trace_reused": true,
+    "existing_plasticity_reused": true,
+    "no_new_persistent_field_learner_required": true,
+    "continuous_value_separate": true,
+    "legacy_pre_mask_route_unchanged_control": true,
+    "86d_input_unchanged": true,
+    "24d_thought_token_unchanged": true,
+    "packet_source_unchanged_by_study": true,
+    "no_per_option_graph_execution": true,
+    "low_rank_not_required_for_mechanical_admission": true,
+    "shared_mechanism_not_yet_admitted": true,
+    "H128_transfer_G_selection_hold": true
+  },
+  "contract_passed": 20,
+  "contract_total": 20,
+  "enum_preflight": {
+    "scores": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "probabilities": [
+      0.011656230956039605,
+      0.03168492079612427,
+      0.0861285444362687,
+      0.23412165725273662,
+      0.6364086465588308
+    ],
+    "zero_score_probabilities": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "zero_score_sample_counts_4096": [
+      779,
+      852,
+      793,
+      805,
+      867
+    ],
+    "expressed_graph_contributors_required_by_prototype": 1
+  },
+  "reference_preflight": {
+    "scores": [
+      0.41100000000000003,
+      0.37900000000000006,
+      0.349,
+      0.493
+    ],
+    "stable_option_ids": [
+      9004,
+      9001,
+      9003,
+      9002
+    ],
+    "permutation": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "selected_stable_id": 9003,
+    "selected_stable_id_after_permutation": 9003,
+    "uncanonicalized_inverse_cdf_counterexample": {
+      "subject_id": 2,
+      "original_selected_id": 9001,
+      "permuted_selected_id": 9004
+    },
+    "mechanical_refinement": "REFERENCE scores remain sidecar-ID-blind; sort valid options by stable structural ID only immediately before the existing categorical kernel, then map the sampled stable ID back to the current slot. This restores pathwise slot-permutation coupling without turning ID into semantic evidence.",
+    "production_performance_open_question": "For current capacity<=5, bounded canonical ordering is cheap. Shared admission should decide vectorized stable-sort versus an option-keyed sampler; either must preserve the same no-ID-in-score semantics and counter determinism."
+  },
+  "scalar_preflight": {
+    "raw": 0.28,
+    "bounded": 0.28,
+    "clip_derivative": 1.0
+  },
+  "credit_preflight": {
+    "target_log_probability": -1.2165528881785224,
+    "argument_log_probability": -1.3405865779619905,
+    "target_node_state_adjoint": [
+      -0.05505601593690837,
+      0.16516804781072503,
+      0.27528007968454177
+    ],
+    "argument_node_state_adjoint": [
+      0.37868542902903746,
+      0.17464195923359038,
+      -0.4334532381789711
+    ],
+    "joint_node_state_adjoint": [
+      0.3236294130921291,
+      0.3398100070443154,
+      -0.1581731584944293
+    ],
+    "causal_trace_field_log_probability": -1.1301183413550606,
+    "analytic_node0_bias_gradient": 0.018732716425759105,
+    "numeric_node0_bias_gradient": 0.018730242135056585,
+    "analytic_edge0_gate_gradient": 0.10490321354743068,
+    "numeric_edge0_gate_gradient": 0.10490401066598487,
+    "existing_plasticity_updated_targets": 3
+  },
+  "compatibility": {
+    "input_width": 86,
+    "trace_width": 24,
+    "candidate_action_ports": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "candidate_argument_ports": [
+      16,
+      17,
+      18,
+      22,
+      23
+    ],
+    "config_source_sha256": "f7e689f4f1b43c6096167a97f4901a68e523466cc81d88f38735745c339df3f1",
+    "candidate_source_sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5",
+    "packet_source_sha256": "0cc123f7df27ec2ca745f4ec1f3ca9560207ba3ff5c8f67921df976183f5a131"
+  },
+  "performance": {
+    "node_capacity": 16,
+    "enum_descriptor_width": 5,
+    "reference_descriptor_width": 6,
+    "max_enum_options": 5,
+    "max_reference_options": 5,
+    "selected_reference_float32_per_entity": 192,
+    "selected_reference_bytes_per_entity": 768,
+    "slot_specific_dense_reference_bytes_per_entity": 704,
+    "selected_minus_dense_bytes": 64,
+    "illustrative_multiplies_per_entity_before_softmax": 222,
+    "full_graph_reruns_per_option": 0,
+    "vectorizable_as_batched_contractions": true,
+    "canonical_reference_sampling_requires_structural_ordering": true,
+    "canonical_ordering_width_bound": 5,
+    "low_rank_not_required_for_current_width": true
+  },
+  "source_identity": [
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "0ab35fd523f201bccd8946066612d2b417bb8f655a1140108d56b9c8c8450183"
+    },
+    {
+      "path": "src/se/subject_vm/policy_decision_eligibility.py",
+      "sha256": "8e957c6133c19ef44fef7a3cb05cc8118526797281a35326f03d4aacdf791dcb"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "b440d8318c357135c8d7567417435fca85ddd0a1d51f50d96a2a02c2556ccada"
+    },
+    {
+      "path": "src/se/subject_vm/action_candidate.py",
+      "sha256": "d99a09e6537473bc9cc1a3f7219c1ba66226aca44f0650a68c51a226832227b5"
+    },
+    {
+      "path": "src/se/subject_vm/entity_relation_working_set.py",
+      "sha256": "35f1d099bdf531c7160a51d031b2af45e52367a57bbcab7787bb9f7743fb5283"
+    },
+    {
+      "path": "src/se/subject_vm/profiles.py",
+      "sha256": "f7e689f4f1b43c6096167a97f4901a68e523466cc81d88f38735745c339df3f1"
+    },
+    {
+      "path": "src/se/knowledge/epistemic_packet.py",
+      "sha256": "0cc123f7df27ec2ca745f4ec1f3ca9560207ba3ff5c8f67921df976183f5a131"
+    },
+    {
+      "path": "docs/迭代/v0.967_graph_owned_structured_operation_field_readout设计.md",
+      "sha256": "9fa20b64221575ec057f4029d83f6952fad33f74d3db3f82e821a3e6ef87c7e5"
+    }
+  ],
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "fresh_scientific_runs": 0,
+  "shared_runtime_change": false,
+  "mechanism_admission": "MECHANICS_QUALIFIED_SHARED_ADMISSION_REVIEW_REQUIRED",
+  "next_component": "REVIEW_GENERIC_SUBJECT_VM_STRUCTURED_OPERATION_FIELD_READOUT_SHARED_MECHANISM_ADMISSION_SOURCE_FIRST",
+  "claim_boundary": "Study-local zero-world mechanical evidence. It qualifies the typed field readout mathematics, neutral fixed-enum exploration, dynamic-reference score permutation, stable-sidecar canonical sampling for pathwise permutation coupling, independent field RNG, separate scalar projection, exact categorical field score gradients, reuse of the existing activation causal trace and feedback plasticity, and bounded vectorized cost. It does not modify shared runtime, prove role-cue sufficiency or E/F learning, change 86D/24D/packet semantics, retire the legacy pre-mask codebook, or authorize transfer/G/Selection. Shared mechanism admission remains a separate decision.",
+  "canonical_sha256": "3cc7cc4736cbe482b3fac38fa8aab2c039c332ba4c85c03e62152d268493a34e"
+}
