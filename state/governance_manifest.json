@@ -37,14 +37,14 @@
   ],
   "active_research_line": "SUBJECT-VM-FOUNDER-DEVELOPMENT-SUPPLY",
   "active_task": {
-    "id": "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
-    "status": "COMPLETE_FIXED6_RECEIVER_CONTENT_ROUTE_STRUCTURALLY_UNEXPOSED_FUTURE_REPLAY_ZERO_INFORMATION_SUPERSEDED_DOSE_SELECTION_REVIEW_NEXT",
-    "purpose": "Stop a mechanically valid but scientifically zero-information fixed6 receiver replay before execution and relocate the active Knowledge gap to natural learned-content causal-dose formation/selection pressure.",
-    "next_p0": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST"
+    "id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
+    "status": "COMPLETE_ORDINARY_NATURAL_DOSE_SEARCH_LOW_VALUE_SELECTION_UNQUALIFIED_DONOR_STRUCTURED_RESPONSIBILITY_REENTRY_SELECTED",
+    "purpose": "Re-rank the Knowledge line after fixed receiver-dose attribution and C8e: keep Selection and alignment repair blocked, preserve controlled receiver positives, and restore D-first structured donor responsibility as the upstream capability boundary.",
+    "next_p0": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY"
   },
-  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST",
+  "active_experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
   "next_experiment_ids": [
-    "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST"
+    "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY"
   ],
   "active_iteration_source": "docs/迭代/v0.957_integrated_natural_protocol_learned_carrier_supply执行结果.md",
   "hard_blocks": [
@@ -122,7 +122,7 @@
     "legacy_target_bound_sources_may_remain": true
   },
   "active_decision_ids": [
-    "DEC-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW"
+    "DEC-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW"
   ],
   "language_authority": {
     "normative_language": "zh-CN",
@@ -135,7 +135,6 @@
     "minimum_han_characters": 80
   },
   "recent_decision_ids": [
-    "DEC-SUBJECT-KNOWLEDGE-RECEIVER-EPISTEMIC-ADDRESS-COMPOSITION-REVIEW",
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-EPISTEMIC-ADDRESS-MATURATION",
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-LEARNED-CONTENT-ADDRESS-OVERLAP-MATURATION",
     "DEC-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
@@ -150,7 +149,8 @@
     "DEC-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-FOUNDER-LEARNING-ATTRIBUTION-REVIEW",
     "DEC-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT",
     "DEC-SUBJECT-VM-LEARNED-PACKET-RECEIVER-FUTURE-CONTENT-CAUSAL-USE-PREFLIGHT",
-    "DEC-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW"
+    "DEC-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW",
+    "DEC-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW"
   ],
   "experiment_tree_navigation": {
     "schema": "active-ancestry-context-v1",
@@ -272,10 +272,11 @@
       "REVIEW_GENERIC_SUBJECT_VM_NATURAL_PROTOCOL_FOUNDER_FUNCTIONAL_CAUSAL_TRANSFER_RESULT_SOURCE_FIRST"
     ],
     "context_docs": [
-      "docs/迭代/v0.961_receiver_future_causal_use_information_value_source-first审查.md",
-      "studies/knowledge_receiver_future_causal_use_information_value_review_v1/review.json",
-      "docs/迭代/v0.933_natural_receiver_addressability_attribution执行结果.md",
-      "docs/迭代/v0.939_learned_packet_receiver_address_joint_supply_panel执行结果.md",
+      "docs/迭代/v0.962_learned_content_causal_dose_selection_pressure_source-first审查.md",
+      "studies/knowledge_learned_content_causal_dose_selection_pressure_review_v1/review.json",
+      "docs/迭代/v0.897_autonomous_dual_parameter_role_native_writer机械预检.md",
+      "docs/迭代/v0.898_autonomous_dual_parameter_learned_heldout_identity_readback机械预检.md",
+      "docs/迭代/v0.820_compositional_horizontal_knowledge_transfer_qualification设计.md",
       "docs/results/COMMUNICATION_C8E_DIRECTIONAL_SELECTION.md"
     ],
     "paused_nodes": [

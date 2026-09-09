@@ -1,0 +1,119 @@
+{
+  "schema": "se-knowledge-learned-content-causal-dose-selection-pressure-review-v1",
+  "status": "ORDINARY_NATURAL_DOSE_SEARCH_LOW_VALUE_SELECTION_UNQUALIFIED_DONOR_STRUCTURED_RESPONSIBILITY_REENTRY_SELECTED",
+  "source_facts": {
+    "all_frozen_sources_exact": true,
+    "natural_receiver_address_supply_nonzero": true,
+    "natural_changed_delivered_nonzero": true,
+    "natural_any_address_joint_nonzero": true,
+    "natural_changed_value_readable_overlap_zero": true,
+    "c8e_directional_selection_clean_negative": true,
+    "direct_protocol_not_mandatory": true,
+    "fixed6_future_replay_zero_information": true,
+    "donor_same_slot_heldout_joint_positive": true,
+    "donor_wire_quantization_crossed": true,
+    "controlled_receiver_learned_content_candidate_use_positive": true,
+    "physical_receiver_content_reuse_positive": true,
+    "compositional_G_existing_share_design": true,
+    "compositional_apparatus_mechanically_qualified": true,
+    "D_first_precedes_full_capstone": true,
+    "G_hidden_pair_not_preaction_leaked": true,
+    "G_component_cuts_exact_zero": true,
+    "same_A_dual_persistence_mechanically_possible": true
+  },
+  "source_fact_passed": 18,
+  "source_fact_total": 18,
+  "review_contracts": {
+    "zero_simulation": true,
+    "zero_simulation_steps": true,
+    "do_not_expand_old_natural_fixed32": true,
+    "do_not_restore_literal_coordinate_protocol_gate": true,
+    "do_not_add_matcher_decoder_multi_input_node": true,
+    "do_not_enable_nglk_genome_two_parent_as_rescue": true,
+    "do_not_tune_address_trace_packet_learning_rates": true,
+    "do_not_reweight_or_rerun_c8e": true,
+    "c8e_negative_is_not_selection_activation_authority": true,
+    "ordinary_world_selection_pressure_is_unqualified_not_proven_absent": true,
+    "controlled_receiver_positive_is_not_natural_prevalence": true,
+    "source_conditioned_donor_positive_is_not_EF_abstraction": true,
+    "full_EFG_capstone_not_next": true,
+    "D_structured_responsibility_is_upstream_of_TPCR": true,
+    "reuse_existing_EF_objective_physics_no_designer_reward": true,
+    "reuse_all_preheldout_dual_parameter_sources_not_only_v0898_six": true,
+    "no_fresh_panel_selected_in_this_review": true,
+    "shared_runtime_change_false": true,
+    "production_default_unchanged": true
+  },
+  "review_contract_passed": 19,
+  "review_contract_total": 19,
+  "evidence_synthesis": {
+    "natural_dose_supply": {
+      "v0936_receiver_any_address": "15/103 first responses",
+      "v0939_learned_changed_delivered": 21,
+      "v0939_receiver_any_address_joint": 2,
+      "v0939_readable_changed_value_joint": 0,
+      "interpretation": "receiver address supply and learned-content delivery both exist, but current utility-free integrated worlds have not produced a readable learned-content treatment dose; repeating the same sparse-coordinate panel has low information value"
+    },
+    "selection": {
+      "c8e": "clean directional communication-capacity selection negative: 4/8 positive versus preregistered 7/8 gate",
+      "interpretation": "ordinary turnover ecology has no qualified evidence that generic communication capacity is consistently selected; this blocks using Selection as a rescue, but does not prove communication can never be useful"
+    },
+    "downstream_reachability": {
+      "v0904": "actual learned donor content gates full heldout receiver operation 7/7 addressed-difference ticks",
+      "v0906": "same content-causal reuse survives physical receiver transport/receipt/storage/cost 7/7",
+      "interpretation": "a readable dose can already drive the unified receiver graph; the current natural zero is not a hard downstream receiver-compute gap"
+    },
+    "donor_boundary": {
+      "v0898": "dual-parameter learned state yields learned-dependent strict-later heldout full candidate 6/19, but only same-slot concrete-identity generalization",
+      "missing": [
+        "cue-defined target abstraction",
+        "slot permutation",
+        "full E/F structured responsibility qualification"
+      ]
+    },
+    "objective_EFG": {
+      "G": "existing parameterized SHARE target×argument physics; one hidden positive cell of16; single-component cuts exact zero",
+      "apparatus": "pre-action hidden pair aliasing closed; same-A dual persistence and packet-content cuts mechanically qualified",
+      "role": "provides objective ordinary consequences where content can matter without designer reward or semantic answer input"
+    }
+  },
+  "route_comparison": {
+    "EXPAND_UTILITY_FREE_NATURAL_FIXED32": {
+      "decision": "REJECT",
+      "reason": "same sparse causal-dose geometry; v0.940/v0.961 show low added discrimination"
+    },
+    "ADD_HARD_ALIGNMENT_OR_DECODER": {
+      "decision": "REJECT",
+      "reason": "controlled receiver use is already positive and direct coordinate protocol is non-mandatory"
+    },
+    "ACTIVATE_SELECTION_NOW": {
+      "decision": "REJECT",
+      "reason": "C8e directional selection is clean negative and donor structured responsibility is still upstream-unqualified"
+    },
+    "FULL_EFG_CAPSTONE_NOW": {
+      "decision": "REJECT_NOW",
+      "reason": "v0.822 D-first dependency remains; T/P/R/C should not absorb donor-source failure"
+    },
+    "POST_AUTONOMOUS_EF_DONOR_REENTRY": {
+      "decision": "SELECT",
+      "reason": "tests the remaining structured-responsibility abstraction on the now-autonomous operation/dual-credit substrate before transfer or selection"
+    }
+  },
+  "next_design": {
+    "id": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
+    "source_pool_rule": "use the complete pre-v0.898 dual-parameter native-writer source set from v0.897, not the six v0.898 heldout positives",
+    "tasks": [
+      "E raw-coordinate responsibility across heldout identity",
+      "F cue-defined target responsibility across identity and slot permutation"
+    ],
+    "fresh_zero_task_entry": true,
+    "purpose": "qualify D structured responsibility on the improved autonomous substrate; do not measure natural prevalence, transfer, G or Selection yet"
+  },
+  "simulation_runs": 0,
+  "simulation_step_calls": 0,
+  "shared_runtime_change": false,
+  "default_change": false,
+  "next_component": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY",
+  "claim_boundary": "Existing-evidence route review only. It does not qualify E/F donor abstraction, natural receiver dose, communication Selection, end-to-end transfer/composition, fitness, or any new mechanism. C8e remains a clean negative rather than a reason to tune or activate Selection.",
+  "canonical_sha256": "32a9662543170ee8fa40a64572d1565cea18e7139ac162fb6fe2c8142ca8d88c"
+}

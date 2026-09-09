@@ -8,11 +8,11 @@
 
 ## 1. 当前任务
 
-v0.961在执行前停止了原计划的strict-later receiver replay：v0.960 observer机械上有效，但其fixed6 primary denominator与v0.933 exact对齐后发现receiver token address为0/6；同一profile dedicated epistemic readback OFF、epistemic legacy observation为空，因此payload-only LIVE/CUT差异没有当前或后续SubjectGraph content dose。继续跑24个v0.930-equivalent worlds只会重测结构上已知的zero。该execution已SUPERSEDE且Simulation=0。当前断点上移为“learned-causal packet已形成并送达，但receiver-readable treatment dose尚未形成”，下一步审已有fixed32 dose geometry与C8e selection negative，判断是稀疏供给、缺少生态选择压力还是一般表示/搜索问题。
+v0.962已完成learned-content causal-dose / Selection-pressure线路重审。natural integrated evidence并非transport/address全零：v0.936有15/103 actual receiver具token address，v0.939有21个learned-changed delivered、2个receiver具任意address，但readable changed-value dose仍0；继续扩同类fixed32主要等待稀疏coordinate碰撞。与此同时v0.904/v0.906已证明actual learned donor content在真正被receiver读取时可7/7因果恢复heldout完整operation并穿过physical receipt/storage/cost，因此不支持decoder/hard receiver gap。C8e directional communication Selection保持clean negative（4/8 vs gate7/8），不能用Selection救dose。更上游未闭合的是D：v0.897有19/19 dual parameter native write，v0.898仅资格化same-slot heldout identity、6/19 learned-dependent full candidate，尚未覆盖F cue/slot abstraction。主线因此恢复D-first，下一design固定使用v0.897全部19条pre-heldout source，不只挑6条positive。
 
-active experiment：`REVIEW_GENERIC_SUBJECT_VM_RECEIVER_FUTURE_CAUSAL_USE_EXECUTION_INFORMATION_VALUE_SOURCE_FIRST`
+active experiment：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST`
 
-next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST`
+next：`DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY`
 
 ## 2. 当前网络结构
 
@@ -27,22 +27,21 @@ next：`REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_S
 
 | 层 | 当前判断 | 处置 |
 |---|---|---|
-| parameterized operation / local Learning mechanics | component-level positive | CLOSED mechanics |
-| natural Learning → packet numeric content | v0.927 causal positive，12 changed packets | POSITIVE |
-| learned-changed packet physical delivery | v0.930 中6个到达real receiver并形成first response | POSITIVE |
-| fixed6 receiver content treatment dose | v0.933 token-address 0/6；payload-only差异未进入graph input | **UPSTREAM ZERO-EXPOSURE** |
-| fixed6 future receiver replay | v0.961证明readback/policy content path也关闭，执行无信息价值 | SUPERSEDED / NEVER EXECUTE |
-| broader natural receiver address supply | v0.936有15/103 actual receiver首响应具任意token address | SUPPLY EXISTS |
-| broader learned-changed delivered × any-address | v0.939有2/21，但changed-value readable overlap仍0 | DOSE UNRESOLVED |
-| direct same-coordinate transceiver protocol | functional/heritable diagnostic motif，不是Knowledge mandatory gate | REFERENCE / PARK |
-| ordinary communication directional Selection | C8e clean negative，4/8 positive vs 7/8 gate | NOT QUALIFIED |
-| U0 true-empty founder | scientific unassisted genesis baseline | MUST REMAIN |
-| NGLK / GenomeOrganization / two-parent | 当前Knowledge证据不授权激活或调参 | OFF / DEFER |
-| fitness / Selection | Knowledge-specific selection unqualified | HOLD |
+| autonomous full operation + dual parameter local Learning | v0.897 target+argument dual write 19/19 | POSITIVE component |
+| donor same-slot heldout identity reuse | v0.898 learned-dependent full candidate 6/19 | POSITIVE bounded |
+| E raw-coordinate / F cue+slot structured responsibility | post-autonomous substrate尚未重测 | **ACTIVE D** |
+| donor wire quantization | repeated ordinary Learning 6/6 any-wire | POSITIVE |
+| controlled receiver learned-content use | v0.904/v0.906 addressed physical content causal reuse 7/7 | POSITIVE component |
+| less-selected natural learned-content delivery | v0.939 21 changed-delivered | POSITIVE supply |
+| natural readable receiver content dose | any-address joint 2/21，但changed-value readable overlap 0 | UNQUALIFIED / no more same-panel expansion |
+| direct same-coordinate transceiver protocol | diagnostic sufficient motif，不是Knowledge mandatory gate | PARK / REFERENCE |
+| ordinary directional communication Selection | C8e 4/8 positive，未达7/8 gate | CLEAN NEGATIVE / HOLD |
+| E/F/G transfer-composition apparatus | v0.820/v0.821 mechanically qualified | DOWNSTREAM after D |
+| integrated Knowledge Selection | D/T/P/R/C之后 | HOLD |
 
 ## 4. 下一动作
 
-Zero-Simulation审查 natural learned-content receiver causal-dose selection pressure：复用v0.936/v0.939/v0.940与C8e，不扩旧panel。机械 causal dose 指“LIVE/CUT不同的payload value实际进入receiver某条input计算路径”，不是给coordinate赋予语义。重点判断 ordinary ecology 是否存在能富集sender/receiver兼容性的选择压力，以及是否应回到原E/F/G Knowledge环境提供客观内容效用，而不是继续在无效用world里等待随机碰撞。不得因此直接加matcher/decoder/multi-input node、启用NGLK/GO/two-parent或调rate。
+设计post-autonomous E/F donor representation re-entry：source pool固定v0.897全部19条dual-parameter native-writer source，在E/F task entry清空acquired/dynamic state，只保留generic structure。E必须测raw-coordinate responsibility跨heldout identity；F必须测cue-defined target responsibility跨identity+slot permutation。不得只挑v0.898六条heldout positive，不选fresh panel、不运行transfer/G/Selection、不加teacher/semantic port/decoder，也不启NGLK/GO/two-parent或调rate。
 
 ## 5. 类型化任务进度树
 

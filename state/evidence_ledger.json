@@ -33917,6 +33917,51 @@
         "studies/knowledge_receiver_future_causal_use_information_value_review_v1/test_review.py"
       ],
       "claim_boundary": "Exact fixed-profile source-route review only. It establishes no general receiver incapacity, semantic coordinate requirement, Knowledge utility, fitness or Selection claim."
+    },
+    {
+      "id": "EVID-SUBJECT-VM-LEARNED-CONTENT-CAUSAL-DOSE-SELECTION-PRESSURE-REVIEW",
+      "experiment_id": "REVIEW_GENERIC_SUBJECT_VM_NATURAL_LEARNED_CONTENT_RECEIVER_CAUSAL_DOSE_SELECTION_PRESSURE_SOURCE_FIRST",
+      "evidence_class": "SOURCE_FIRST_REVIEW",
+      "status": "ORDINARY_NATURAL_DOSE_SEARCH_LOW_VALUE_SELECTION_UNQUALIFIED_DONOR_STRUCTURED_RESPONSIBILITY_REENTRY_SELECTED",
+      "source_doc": "docs/迭代/v0.962_learned_content_causal_dose_selection_pressure_source-first审查.md",
+      "simulation_runs": 0,
+      "simulation_step_calls": 0,
+      "formal": false,
+      "findings": {
+        "artifact_canonical_sha256": "32a9662543170ee8fa40a64572d1565cea18e7139ac162fb6fe2c8142ca8d88c",
+        "source_facts": "18/18",
+        "review_contracts": "19/19",
+        "v0936_receiver_any_address": "15/103",
+        "v0939_changed_delivered": 21,
+        "v0939_any_address_joint": 2,
+        "v0939_readable_changed_value_joint": 0,
+        "c8e_directional_selection": "CLEAN_NEGATIVE_4_OF_8_VS_7_OF_8_GATE",
+        "controlled_receiver_content_reuse": "v0.904/v0.906 7/7 addressed physical causal use",
+        "donor_current_boundary": "v0.898 same-slot heldout full candidate 6/19; cue-defined/slot-permuted E/F not qualified",
+        "selected_route": "POST_AUTONOMOUS_EF_DONOR_REENTRY",
+        "next_component": "DESIGN_GENERIC_SUBJECT_VM_POST_AUTONOMOUS_CONDITIONAL_EF_DONOR_REPRESENTATION_REENTRY"
+      },
+      "artifacts": [
+        "docs/迭代/v0.962_learned_content_causal_dose_selection_pressure_source-first审查.md",
+        "studies/knowledge_learned_content_causal_dose_selection_pressure_review_v1/review.json",
+        "studies/knowledge_learned_content_causal_dose_selection_pressure_review_v1/review.py",
+        "studies/knowledge_learned_content_causal_dose_selection_pressure_review_v1/test_review.py"
+      ],
+      "parent_evidence_ids": [
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-QUALIFICATION-DESIGN",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-PREFLIGHT",
+        "EVID-SUBJECT-KNOWLEDGE-COMPOSITIONAL-TRANSFER-APPARATUS-RESULT-REVIEW",
+        "EVID-SUBJECT-KNOWLEDGE-AUTONOMOUS-DUAL-PARAMETER-LEARNED-HELDOUT-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-REPEATED-EXPERIENCE-CARRIER-QUANTIZATION-ALIGNMENT",
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-RECEIVER-CONTENT-GATED-OPERATION-READBACK",
+        "EVID-SUBJECT-KNOWLEDGE-DUAL-WIRE-PHYSICAL-RECEIVER-CONTENT-CAUSAL-READBACK",
+        "EVID-SUBJECT-VM-NATURAL-EPISTEMIC-ADDRESS-SUPPLY-COVERAGE",
+        "EVID-SUBJECT-VM-LEARNED-PACKET-RECEIVER-ADDRESS-JOINT-SUPPLY-PANEL",
+        "EVID-SUBJECT-VM-INTEGRATED-NATURAL-PROTOCOL-LEARNED-CARRIER-SUPPLY-REVIEW",
+        "EVID-SUBJECT-VM-PROTOCOL-JOINT-ROUTE-REASSESSMENT",
+        "EVID-SUBJECT-VM-RECEIVER-FUTURE-CAUSAL-USE-INFORMATION-VALUE-REVIEW"
+      ],
+      "claim_boundary": "Existing-evidence route review only; no E/F donor qualification, natural receiver dose, communication Selection, end-to-end transfer/composition, fitness or mechanism admission."
     }
   ]
 }
